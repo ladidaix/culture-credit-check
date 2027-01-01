@@ -62,7 +62,7 @@
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.73.0",
     "vite": "8.1.7",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   },
   "license": "AGPL-3.0-or-later",
   "description": "Source-linked credit checks for cultural journalism.",
