@@ -1,0 +1,14 @@
+node_modules
+dist
+.output
+.vinxi
+.vercel
+.tanstack
+.wrangler
+public
+src/data
+pnpm-lock.yaml
+package-lock.json
+bun.lock
+routeTree.gen.ts
+src/routeTree.gen.ts

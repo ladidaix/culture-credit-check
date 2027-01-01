@@ -1,0 +1,2337 @@
+[
+ {
+  "id": "tv-film-2073-asif-kapadia-2024",
+  "lane": "tv-film",
+  "type": "Film",
+  "title": "2073",
+  "artist": "Asif Kapadia",
+  "year": 2024,
+  "region": "Europe",
+  "country": "United Kingdom",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-1",
+    "role": "Director",
+    "confidence": "sourced",
+    "maker": "Asif Kapadia",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Director statement (P57)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-2",
+    "role": "Screenwriter",
+    "confidence": "sourced",
+    "maker": "Asif Kapadia",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Screenwriter statement (P58)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-3",
+    "role": "Producer",
+    "confidence": "sourced",
+    "maker": "Asif Kapadia",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Producer statement (P162)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-4",
+    "role": "Screenwriter",
+    "confidence": "sourced",
+    "maker": "Tony Grisoni",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Screenwriter statement (P58)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-5",
+    "role": "Cast member",
+    "confidence": "sourced",
+    "maker": "Samantha Morton",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Cast member statement (P161)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-6",
+    "role": "Cast member",
+    "confidence": "sourced",
+    "maker": "Naomi Ackie",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Cast member statement (P161)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-7",
+    "role": "Composer",
+    "confidence": "sourced",
+    "maker": "Antonio Pinto",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Composer statement (P86)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "books-naruto-masashi-kishimoto-nd",
+  "lane": "comics-graphic-storytelling",
+  "type": "Book",
+  "title": "Naruto",
+  "artist": "Masashi Kishimoto",
+  "year": 0,
+  "region": "Asia",
+  "country": "Japan",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "books-naruto-masashi-kishimoto-nd-1",
+    "role": "Author",
+    "confidence": "sourced",
+    "maker": "Masashi Kishimoto",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Author statement (P50)",
+     "url": "https://www.wikidata.org/wiki/Q26971382",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "books-naruto-masashi-kishimoto-nd-2",
+    "role": "Illustrator",
+    "confidence": "sourced",
+    "maker": "Masashi Kishimoto",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Illustrator statement (P110)",
+     "url": "https://www.wikidata.org/wiki/Q26971382",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "internet-culture-domo-kun-nhk-1998",
+  "lane": "internet-culture",
+  "type": "Internet work",
+  "title": "Domo-kun",
+  "artist": "NHK",
+  "year": 1998,
+  "region": "Asia",
+  "country": "Japan",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "internet-culture-domo-kun-nhk-1998-1",
+    "role": "Creator",
+    "confidence": "sourced",
+    "maker": "NHK",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Creator statement (P170)",
+     "url": "https://www.wikidata.org/wiki/Q1272738",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "internet-culture-domo-kun-nhk-1998-2",
+    "role": "Designer",
+    "confidence": "sourced",
+    "maker": "Tsuneo Gōda",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Designer statement (P287)",
+     "url": "https://www.wikidata.org/wiki/Q1272738",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "fashion-celine-celine-vipiana-1945",
+  "lane": "fashion",
+  "type": "Fashion house or brand",
+  "title": "Celine",
+  "artist": "Céline Vipiana",
+  "year": 1945,
+  "region": "Europe",
+  "country": "France",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "fashion-celine-celine-vipiana-1945-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Céline Vipiana",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q948531",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "beauty-fenty-beauty-rihanna-2018",
+  "lane": "beauty",
+  "type": "Beauty brand or house",
+  "title": "Fenty Beauty",
+  "artist": "Rihanna",
+  "year": 2018,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "beauty-fenty-beauty-rihanna-2018-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Rihanna",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q51135597",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "politics-government-league-of-the-just-theodor-schuster-1836",
+  "lane": "politics-government",
+  "type": "Political party",
+  "title": "League of the Just",
+  "artist": "Theodor Schuster",
+  "year": 1836,
+  "region": "Europe",
+  "country": "France",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "politics-government-league-of-the-just-theodor-schuster-1836-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Theodor Schuster",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q1005223",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "science-health-centre-for-advanced-studies-of-african-societies-kwesi-kwaa-prah-1997",
+  "lane": "science-space",
+  "type": "Research institute",
+  "title": "Centre for Advanced Studies of African Societies",
+  "artist": "Kwesi Kwaa Prah",
+  "year": 1997,
+  "region": "Africa",
+  "country": "South Africa",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "science-health-centre-for-advanced-studies-of-african-societies-kwesi-kwaa-prah-1997-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Kwesi Kwaa Prah",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q100267075",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969",
+  "lane": "business-economy",
+  "type": "Company",
+  "title": "Airbus Commercial Aircraft",
+  "artist": "Roger Béteille",
+  "year": 1969,
+  "region": "Europe",
+  "country": "France",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Roger Béteille",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-2",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Felix Kracht",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-3",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Henri Ziegler",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-4",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Franz Josef Strauß",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-5",
+    "role": "Chief executive officer",
+    "confidence": "sourced",
+    "maker": "Tom Enders",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Chief executive officer statement (P169)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-6",
+    "role": "Chief executive officer",
+    "confidence": "sourced",
+    "maker": "Guillaume Faury",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Chief executive officer statement (P169)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "climate-environment-team-seas-mrbeast-2021",
+  "lane": "climate-environment",
+  "type": "Environmental organization",
+  "title": "Team Seas",
+  "artist": "MrBeast",
+  "year": 2021,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "climate-environment-team-seas-mrbeast-2021-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "MrBeast",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q109321467",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "climate-environment-team-seas-mrbeast-2021-2",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Mark Rober",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q109321467",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "technology-ai-java-james-gosling-1995",
+  "lane": "technology-ai",
+  "type": "Software",
+  "title": "Java",
+  "artist": "James Gosling",
+  "year": 1995,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "technology-ai-java-james-gosling-1995-1",
+    "role": "Designer",
+    "confidence": "sourced",
+    "maker": "James Gosling",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Designer statement (P287)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "technology-ai-java-james-gosling-1995-2",
+    "role": "Developer",
+    "confidence": "sourced",
+    "maker": "James Gosling",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Developer statement (P178)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "technology-ai-java-james-gosling-1995-3",
+    "role": "Designer",
+    "confidence": "sourced",
+    "maker": "Sun Microsystems",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Designer statement (P287)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "technology-ai-java-james-gosling-1995-4",
+    "role": "Developer",
+    "confidence": "sourced",
+    "maker": "Sun Microsystems",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Developer statement (P178)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "technology-ai-java-james-gosling-1995-5",
+    "role": "Developer",
+    "confidence": "sourced",
+    "maker": "Oracle Corporation",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Developer statement (P178)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "education-california-college-of-the-arts-frederick-meyer-1907",
+  "lane": "education",
+  "type": "University",
+  "title": "California College of the Arts",
+  "artist": "Frederick Meyer",
+  "year": 1907,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "education-california-college-of-the-arts-frederick-meyer-1907-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Frederick Meyer",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q1026804",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "crime-courts-nissan-motors-vs-nissan-computer-stephen-s-trott-nd",
+  "lane": "crime-courts",
+  "type": "Legal case",
+  "title": "Nissan Motors vs. Nissan Computer",
+  "artist": "Stephen S. Trott",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "crime-courts-nissan-motors-vs-nissan-computer-stephen-s-trott-nd-1",
+    "role": "Judge",
+    "confidence": "sourced",
+    "maker": "Stephen S. Trott",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Judge statement (P1594)",
+     "url": "https://www.wikidata.org/wiki/Q10265836",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "crime-courts-nissan-motors-vs-nissan-computer-stephen-s-trott-nd-2",
+    "role": "Judge",
+    "confidence": "sourced",
+    "maker": "Pamela Ann Rymer",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Judge statement (P1594)",
+     "url": "https://www.wikidata.org/wiki/Q10265836",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "crime-courts-nissan-motors-vs-nissan-computer-stephen-s-trott-nd-3",
+    "role": "Judge",
+    "confidence": "sourced",
+    "maker": "Sidney Runyan Thomas",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Judge statement (P1594)",
+     "url": "https://www.wikidata.org/wiki/Q10265836",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sports-koi-ibai-llanos-2021",
+  "lane": "sports",
+  "type": "Sports team",
+  "title": "KOI",
+  "artist": "Ibai Llanos",
+  "year": 2021,
+  "region": "Europe",
+  "country": "Spain",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "sports-koi-ibai-llanos-2021-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Ibai Llanos",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q111372669",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "sports-koi-ibai-llanos-2021-2",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Gerard Piqué",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q111372669",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "local-community-newport-mercury-ann-smith-franklin-1758",
+  "lane": "journalism-media-advertising",
+  "type": "Newspaper",
+  "title": "Newport Mercury",
+  "artist": "Ann Smith Franklin",
+  "year": 1758,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "local-community-newport-mercury-ann-smith-franklin-1758-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Ann Smith Franklin",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q100278441",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "world-global-partnership-on-artificial-intelligence-australia-2020",
+  "lane": "politics-government",
+  "type": "International organization",
+  "title": "Global Partnership on Artificial Intelligence",
+  "artist": "Australia",
+  "year": 2020,
+  "region": "Europe",
+  "country": "France",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-1",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Australia",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-2",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "France",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-3",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Germany",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-4",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "India",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-5",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Italy",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-6",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Japan",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-7",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Mexico",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-8",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "New Zealand",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-9",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "South Korea",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-10",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Singapore",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-11",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Slovenia",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-12",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "United Kingdom",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-13",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "United States",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "world-global-partnership-on-artificial-intelligence-australia-2020-14",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "European Union",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q105730365",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "music-the-greatest-hits-volume-2-20-more-good-vibrations-brian-wilson-1999",
+  "lane": "music",
+  "type": "Album",
+  "title": "The Greatest Hits – Volume 2: 20 More Good Vibrations",
+  "artist": "Brian Wilson",
+  "year": 1999,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "music-the-greatest-hits-volume-2-20-more-good-vibrations-brian-wilson-1999-1",
+    "role": "Producer",
+    "confidence": "sourced",
+    "maker": "Brian Wilson",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Producer statement (P162)",
+     "url": "https://www.wikidata.org/wiki/Q527878",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   },
+   {
+    "id": "music-the-greatest-hits-volume-2-20-more-good-vibrations-brian-wilson-1999-2",
+    "role": "Performer",
+    "confidence": "sourced",
+    "maker": "The Beach Boys",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Performer statement (P175)",
+     "url": "https://www.wikidata.org/wiki/Q527878",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "music-good-vibrations-brian-wilson-1966",
+  "lane": "music",
+  "type": "Song",
+  "title": "Good Vibrations",
+  "artist": "Brian Wilson",
+  "year": 1966,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "music-good-vibrations-brian-wilson-1966-1",
+    "role": "Composer",
+    "confidence": "sourced",
+    "maker": "Brian Wilson",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Composer statement (P86)",
+     "url": "https://www.wikidata.org/wiki/Q842176",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   },
+   {
+    "id": "music-good-vibrations-brian-wilson-1966-2",
+    "role": "Lyricist",
+    "confidence": "sourced",
+    "maker": "Brian Wilson",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Lyricist statement (P676)",
+     "url": "https://www.wikidata.org/wiki/Q842176",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   },
+   {
+    "id": "music-good-vibrations-brian-wilson-1966-3",
+    "role": "Performer",
+    "confidence": "sourced",
+    "maker": "The Beach Boys",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Performer statement (P175)",
+     "url": "https://www.wikidata.org/wiki/Q842176",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "music-good-vibrations-best-of-the-beach-boys-the-beach-boys-1975",
+  "lane": "music",
+  "type": "Album",
+  "title": "Good Vibrations – Best of The Beach Boys",
+  "artist": "The Beach Boys",
+  "year": 1975,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "music-good-vibrations-best-of-the-beach-boys-the-beach-boys-1975-1",
+    "role": "Performer",
+    "confidence": "sourced",
+    "maker": "The Beach Boys",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Performer statement (P175)",
+     "url": "https://www.wikidata.org/wiki/Q943673",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "music-good-vibrations-thirty-years-of-the-beach-boys-the-beach-boys-1993",
+  "lane": "music",
+  "type": "Album",
+  "title": "Good Vibrations: Thirty Years of The Beach Boys",
+  "artist": "The Beach Boys",
+  "year": 1993,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "music-good-vibrations-thirty-years-of-the-beach-boys-the-beach-boys-1993-1",
+    "role": "Performer",
+    "confidence": "sourced",
+    "maker": "The Beach Boys",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Performer statement (P175)",
+     "url": "https://www.wikidata.org/wiki/Q1757211",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "music-the-greatest-hits-volume-1-20-good-vibrations-murry-wilson-1999",
+  "lane": "music",
+  "type": "Album",
+  "title": "The Greatest Hits – Volume 1: 20 Good Vibrations",
+  "artist": "Murry Wilson",
+  "year": 1999,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "music-the-greatest-hits-volume-1-20-good-vibrations-murry-wilson-1999-1",
+    "role": "Producer",
+    "confidence": "sourced",
+    "maker": "Murry Wilson",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Producer statement (P162)",
+     "url": "https://www.wikidata.org/wiki/Q1761360",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   },
+   {
+    "id": "music-the-greatest-hits-volume-1-20-good-vibrations-murry-wilson-1999-2",
+    "role": "Performer",
+    "confidence": "sourced",
+    "maker": "The Beach Boys",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Performer statement (P175)",
+     "url": "https://www.wikidata.org/wiki/Q1761360",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "music-piano-vibrations-rick-wakeman-1971",
+  "lane": "music",
+  "type": "Album",
+  "title": "Piano Vibrations",
+  "artist": "Rick Wakeman",
+  "year": 1971,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "music-piano-vibrations-rick-wakeman-1971-1",
+    "role": "Performer",
+    "confidence": "sourced",
+    "maker": "Rick Wakeman",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Performer statement (P175)",
+     "url": "https://www.wikidata.org/wiki/Q2673409",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "music-more-love-and-good-vibrations-desireless-2007",
+  "lane": "music",
+  "type": "Album",
+  "title": "More Love and Good Vibrations",
+  "artist": "Desireless",
+  "year": 2007,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "music-more-love-and-good-vibrations-desireless-2007-1",
+    "role": "Performer",
+    "confidence": "sourced",
+    "maker": "Desireless",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Performer statement (P175)",
+     "url": "https://www.wikidata.org/wiki/Q3323882",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "science-health-paul-tanner-musician-with-good-vibrations-dies-at-95-bruce-weber-2013",
+  "lane": "science-space",
+  "type": "Scholarly article",
+  "title": "Paul Tanner, Musician With ‘Good Vibrations,’ Dies at 95",
+  "artist": "Bruce Weber",
+  "year": 2013,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "science-health-paul-tanner-musician-with-good-vibrations-dies-at-95-bruce-weber-2013-1",
+    "role": "Author",
+    "confidence": "sourced",
+    "maker": "Bruce Weber",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Author statement (P50)",
+     "url": "https://www.wikidata.org/wiki/Q123616949",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "books-the-physics-of-vibrations-and-waves-h-j-pain-1968",
+  "lane": "books",
+  "type": "Book",
+  "title": "The Physics of Vibrations and Waves",
+  "artist": "H. J. Pain",
+  "year": 1968,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "eng",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "books-the-physics-of-vibrations-and-waves-h-j-pain-1968-1",
+    "role": "Author",
+    "confidence": "sourced",
+    "maker": "H. J. Pain",
+    "source": {
+     "label": "Open Library",
+     "reference": "Catalog author field (subject: science)",
+     "url": "https://openlibrary.org/works/OL1947924W",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "books-truth-vibrations-david-icke-1991",
+  "lane": "books",
+  "type": "Book",
+  "title": "Truth Vibrations",
+  "artist": "David Icke",
+  "year": 1991,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "eng",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "books-truth-vibrations-david-icke-1991-1",
+    "role": "Author",
+    "confidence": "sourced",
+    "maker": "David Icke",
+    "source": {
+     "label": "Open Library",
+     "reference": "Catalog author field (subject: biography)",
+     "url": "https://openlibrary.org/works/OL8726677W",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-26"
+    }
+   }
+  ]
+ },
+ {
+  "id": "philosophy-religion-spirituality-plato-plato-nd",
+  "lane": "philosophy-religion-spirituality",
+  "type": "Philosopher",
+  "title": "Plato",
+  "artist": "Plato",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "Classical Athens",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "philosophy-religion-spirituality-plato-plato-nd-1",
+    "role": "Philosopher",
+    "confidence": "sourced",
+    "maker": "Plato",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Occupation statement (P106)",
+     "url": "https://www.wikidata.org/wiki/Q859",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "philosophy-religion-spirituality-aristotle-aristotle-nd",
+  "lane": "philosophy-religion-spirituality",
+  "type": "Philosopher",
+  "title": "Aristotle",
+  "artist": "Aristotle",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "philosophy-religion-spirituality-aristotle-aristotle-nd-1",
+    "role": "Philosopher",
+    "confidence": "sourced",
+    "maker": "Aristotle",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Occupation statement (P106)",
+     "url": "https://www.wikidata.org/wiki/Q868",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "books-the-tale-of-genji-murasaki-shikibu-1010",
+  "lane": "books",
+  "type": "Book",
+  "title": "The Tale of Genji",
+  "artist": "Murasaki Shikibu",
+  "year": 1010,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "books-the-tale-of-genji-murasaki-shikibu-1010-1",
+    "role": "Author",
+    "confidence": "sourced",
+    "maker": "Murasaki Shikibu",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "books-mona-lisa-age-twelve-fernando-botero-1959",
+  "lane": "art-design-architecture",
+  "type": "Painting",
+  "title": "Mona Lisa, Age Twelve",
+  "artist": "Fernando Botero",
+  "year": 1959,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "books-mona-lisa-age-twelve-fernando-botero-1959-1",
+    "role": "Painter",
+    "confidence": "sourced",
+    "maker": "Fernando Botero",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "theater-dance-hamilton-camp-hamilton-camp-nd",
+  "lane": "theater-dance",
+  "type": "Stage actor",
+  "title": "Hamilton Camp",
+  "artist": "Hamilton Camp",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "theater-dance-hamilton-camp-hamilton-camp-nd-1",
+    "role": "Actor",
+    "confidence": "sourced",
+    "maker": "Hamilton Camp",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "games-minecraft-bedrock-edition-xbox-game-studios-2011",
+  "lane": "games",
+  "type": "Video game",
+  "title": "Minecraft: Bedrock Edition",
+  "artist": "Xbox Game Studios",
+  "year": 2011,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "games-minecraft-bedrock-edition-xbox-game-studios-2011-1",
+    "role": "Developer",
+    "confidence": "sourced",
+    "maker": "Xbox Game Studios",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "health-medicine-0-005-sodium-hypochlorite-final-rinse-solution-in-atopic-dermatitis-donna-marie-l-sarrosa-md-fpds-2014",
+  "lane": "health-medicine",
+  "type": "Clinical trial",
+  "title": "0.005% Sodium Hypochlorite Final Rinse Solution in Atopic Dermatitis",
+  "artist": "Donna Marie L. Sarrosa",
+  "year": 2014,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "health-medicine-0-005-sodium-hypochlorite-final-rinse-solution-in-atopic-dermatitis-donna-marie-l-sarrosa-md-fpds-2014-1",
+    "role": "Researcher",
+    "confidence": "sourced",
+    "maker": "Donna Marie L. Sarrosa",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "food-agriculture-33-fried-chicken-mercuries-group-nd",
+  "lane": "food-agriculture",
+  "type": "Restaurant",
+  "title": "33 Fried Chicken",
+  "artist": "Mercuries Group",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "food-agriculture-33-fried-chicken-mercuries-group-nd-1",
+    "role": "Operator",
+    "confidence": "sourced",
+    "maker": "Mercuries Group",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "travel-hospitality-2-fevrier-radisson-blu-1980",
+  "lane": "travel-hospitality",
+  "type": "Hotel",
+  "title": "2 Février",
+  "artist": "Radisson Blu",
+  "year": 1980,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "travel-hospitality-2-fevrier-radisson-blu-1980-1",
+    "role": "Operator",
+    "confidence": "sourced",
+    "maker": "Radisson Blu",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "housing-cities-a-g-krishna-menon-a-g-krishna-menon-nd",
+  "lane": "housing-cities",
+  "type": "Urban planner",
+  "title": "A. G. Krishna Menon",
+  "artist": "A. G. Krishna Menon",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "housing-cities-a-g-krishna-menon-a-g-krishna-menon-nd-1",
+    "role": "Architect",
+    "confidence": "sourced",
+    "maker": "A. G. Krishna Menon",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "labor-work-a-j-muste-a-j-muste-nd",
+  "lane": "labor-work",
+  "type": "Labor leader",
+  "title": "A. J. Muste",
+  "artist": "A. J. Muste",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "labor-work-a-j-muste-a-j-muste-nd-1",
+    "role": "Operator",
+    "confidence": "sourced",
+    "maker": "A. J. Muste",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "books-mona-lisa-age-twelve-fernando-botero-1959-b",
+  "lane": "art-design-architecture",
+  "type": "Painting",
+  "title": "Mona Lisa, Age Twelve (study)",
+  "artist": "Fernando Botero",
+  "year": 1959,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "books-mona-lisa-age-twelve-fernando-botero-1959-1-b",
+    "role": "Painter",
+    "confidence": "sourced",
+    "maker": "Fernando Botero",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tv-film-2073-asif-kapadia-2024-b",
+  "lane": "tv-film",
+  "type": "Film",
+  "title": "2073 (second fixture)",
+  "artist": "Asif Kapadia",
+  "year": 2024,
+  "region": "Europe",
+  "country": "United Kingdom",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-1-b",
+    "role": "Director",
+    "confidence": "sourced",
+    "maker": "Asif Kapadia",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Director statement (P57)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-2",
+    "role": "Screenwriter",
+    "confidence": "sourced",
+    "maker": "Asif Kapadia",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Screenwriter statement (P58)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-3",
+    "role": "Producer",
+    "confidence": "sourced",
+    "maker": "Asif Kapadia",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Producer statement (P162)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-4",
+    "role": "Screenwriter",
+    "confidence": "sourced",
+    "maker": "Tony Grisoni",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Screenwriter statement (P58)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-5",
+    "role": "Cast member",
+    "confidence": "sourced",
+    "maker": "Samantha Morton",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Cast member statement (P161)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-6",
+    "role": "Cast member",
+    "confidence": "sourced",
+    "maker": "Naomi Ackie",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Cast member statement (P161)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "tv-film-2073-asif-kapadia-2024-7",
+    "role": "Composer",
+    "confidence": "sourced",
+    "maker": "Antonio Pinto",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Composer statement (P86)",
+     "url": "https://www.wikidata.org/wiki/Q127785559",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "books-naruto-masashi-kishimoto-nd-b",
+  "lane": "comics-graphic-storytelling",
+  "type": "Book",
+  "title": "Naruto (second fixture)",
+  "artist": "Masashi Kishimoto",
+  "year": 0,
+  "region": "Asia",
+  "country": "Japan",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "books-naruto-masashi-kishimoto-nd-1-b",
+    "role": "Author",
+    "confidence": "sourced",
+    "maker": "Masashi Kishimoto",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Author statement (P50)",
+     "url": "https://www.wikidata.org/wiki/Q26971382",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "books-naruto-masashi-kishimoto-nd-2",
+    "role": "Illustrator",
+    "confidence": "sourced",
+    "maker": "Masashi Kishimoto",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Illustrator statement (P110)",
+     "url": "https://www.wikidata.org/wiki/Q26971382",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "internet-culture-domo-kun-nhk-1998-b",
+  "lane": "internet-culture",
+  "type": "Internet work",
+  "title": "Domo-kun (second fixture)",
+  "artist": "NHK",
+  "year": 1998,
+  "region": "Asia",
+  "country": "Japan",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "internet-culture-domo-kun-nhk-1998-1-b",
+    "role": "Creator",
+    "confidence": "sourced",
+    "maker": "NHK",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Creator statement (P170)",
+     "url": "https://www.wikidata.org/wiki/Q1272738",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   },
+   {
+    "id": "internet-culture-domo-kun-nhk-1998-2",
+    "role": "Designer",
+    "confidence": "sourced",
+    "maker": "Tsuneo Gōda",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Designer statement (P287)",
+     "url": "https://www.wikidata.org/wiki/Q1272738",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "fashion-celine-celine-vipiana-1945-b",
+  "lane": "fashion",
+  "type": "Fashion house or brand",
+  "title": "Celine (second fixture)",
+  "artist": "Céline Vipiana",
+  "year": 1945,
+  "region": "Europe",
+  "country": "France",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "fashion-celine-celine-vipiana-1945-1-b",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Céline Vipiana",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q948531",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "beauty-fenty-beauty-rihanna-2018-b",
+  "lane": "beauty",
+  "type": "Beauty brand or house",
+  "title": "Fenty Beauty (second fixture)",
+  "artist": "Rihanna",
+  "year": 2018,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "beauty-fenty-beauty-rihanna-2018-1-b",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Rihanna",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q51135597",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-22"
+    }
+   }
+  ]
+ },
+ {
+  "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-b",
+  "lane": "business-economy",
+  "type": "Company",
+  "title": "Airbus Commercial Aircraft (second fixture)",
+  "artist": "Roger Béteille",
+  "year": 1969,
+  "region": "Europe",
+  "country": "France",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-1-b",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Roger Béteille",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-2",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Felix Kracht",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-3",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Henri Ziegler",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-4",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Franz Josef Strauß",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-5",
+    "role": "Chief executive officer",
+    "confidence": "sourced",
+    "maker": "Tom Enders",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Chief executive officer statement (P169)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "business-economy-airbus-commercial-aircraft-roger-beteille-1969-6",
+    "role": "Chief executive officer",
+    "confidence": "sourced",
+    "maker": "Guillaume Faury",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Chief executive officer statement (P169)",
+     "url": "https://www.wikidata.org/wiki/Q67",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "climate-environment-team-seas-mrbeast-2021-b",
+  "lane": "climate-environment",
+  "type": "Environmental organization",
+  "title": "Team Seas (second fixture)",
+  "artist": "MrBeast",
+  "year": 2021,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "climate-environment-team-seas-mrbeast-2021-1-b",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "MrBeast",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q109321467",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "climate-environment-team-seas-mrbeast-2021-2",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Mark Rober",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q109321467",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "technology-ai-java-james-gosling-1995-b",
+  "lane": "technology-ai",
+  "type": "Software",
+  "title": "Java (second fixture)",
+  "artist": "James Gosling",
+  "year": 1995,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "technology-ai-java-james-gosling-1995-1-b",
+    "role": "Designer",
+    "confidence": "sourced",
+    "maker": "James Gosling",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Designer statement (P287)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "technology-ai-java-james-gosling-1995-2",
+    "role": "Developer",
+    "confidence": "sourced",
+    "maker": "James Gosling",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Developer statement (P178)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "technology-ai-java-james-gosling-1995-3",
+    "role": "Designer",
+    "confidence": "sourced",
+    "maker": "Sun Microsystems",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Designer statement (P287)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "technology-ai-java-james-gosling-1995-4",
+    "role": "Developer",
+    "confidence": "sourced",
+    "maker": "Sun Microsystems",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Developer statement (P178)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "technology-ai-java-james-gosling-1995-5",
+    "role": "Developer",
+    "confidence": "sourced",
+    "maker": "Oracle Corporation",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Developer statement (P178)",
+     "url": "https://www.wikidata.org/wiki/Q251",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "education-california-college-of-the-arts-frederick-meyer-1907-b",
+  "lane": "education",
+  "type": "University",
+  "title": "California College of the Arts (second fixture)",
+  "artist": "Frederick Meyer",
+  "year": 1907,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "education-california-college-of-the-arts-frederick-meyer-1907-1-b",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Frederick Meyer",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q1026804",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "crime-courts-nissan-motors-vs-nissan-computer-stephen-s-trott-nd-b",
+  "lane": "crime-courts",
+  "type": "Legal case",
+  "title": "Nissan Motors vs. Nissan Computer (second fixture)",
+  "artist": "Stephen S. Trott",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "crime-courts-nissan-motors-vs-nissan-computer-stephen-s-trott-nd-1-b",
+    "role": "Judge",
+    "confidence": "sourced",
+    "maker": "Stephen S. Trott",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Judge statement (P1594)",
+     "url": "https://www.wikidata.org/wiki/Q10265836",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "crime-courts-nissan-motors-vs-nissan-computer-stephen-s-trott-nd-2",
+    "role": "Judge",
+    "confidence": "sourced",
+    "maker": "Pamela Ann Rymer",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Judge statement (P1594)",
+     "url": "https://www.wikidata.org/wiki/Q10265836",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "crime-courts-nissan-motors-vs-nissan-computer-stephen-s-trott-nd-3",
+    "role": "Judge",
+    "confidence": "sourced",
+    "maker": "Sidney Runyan Thomas",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Judge statement (P1594)",
+     "url": "https://www.wikidata.org/wiki/Q10265836",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sports-koi-ibai-llanos-2021-b",
+  "lane": "sports",
+  "type": "Sports team",
+  "title": "KOI (second fixture)",
+  "artist": "Ibai Llanos",
+  "year": 2021,
+  "region": "Europe",
+  "country": "Spain",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "sports-koi-ibai-llanos-2021-1-b",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Ibai Llanos",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q111372669",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   },
+   {
+    "id": "sports-koi-ibai-llanos-2021-2",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Gerard Piqué",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q111372669",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "local-community-newport-mercury-ann-smith-franklin-1758-b",
+  "lane": "journalism-media-advertising",
+  "type": "Newspaper",
+  "title": "Newport Mercury (second fixture)",
+  "artist": "Ann Smith Franklin",
+  "year": 1758,
+  "region": "North America",
+  "country": "United States",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "local-community-newport-mercury-ann-smith-franklin-1758-1-b",
+    "role": "Founder",
+    "confidence": "sourced",
+    "maker": "Ann Smith Franklin",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Founder statement (P112)",
+     "url": "https://www.wikidata.org/wiki/Q100278441",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-25"
+    }
+   }
+  ]
+ },
+ {
+  "id": "theater-dance-hamilton-camp-hamilton-camp-nd-b",
+  "lane": "theater-dance",
+  "type": "Stage actor",
+  "title": "Hamilton Camp (second fixture)",
+  "artist": "Hamilton Camp",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "theater-dance-hamilton-camp-hamilton-camp-nd-1-b",
+    "role": "Actor",
+    "confidence": "sourced",
+    "maker": "Hamilton Camp",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "games-minecraft-bedrock-edition-xbox-game-studios-2011-b",
+  "lane": "games",
+  "type": "Video game",
+  "title": "Minecraft: Bedrock Edition (second fixture)",
+  "artist": "Xbox Game Studios",
+  "year": 2011,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "games-minecraft-bedrock-edition-xbox-game-studios-2011-1-b",
+    "role": "Developer",
+    "confidence": "sourced",
+    "maker": "Xbox Game Studios",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "health-medicine-0-005-sodium-hypochlorite-final-rinse-solution-in-atopic-dermatitis-donna-marie-l-sarrosa-md-fpds-2014-b",
+  "lane": "health-medicine",
+  "type": "Clinical trial",
+  "title": "0.005% Sodium Hypochlorite Final Rinse Solution in Atopic Dermatitis (second fixture)",
+  "artist": "Donna Marie L. Sarrosa",
+  "year": 2014,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "health-medicine-0-005-sodium-hypochlorite-final-rinse-solution-in-atopic-dermatitis-donna-marie-l-sarrosa-md-fpds-2014-1-b",
+    "role": "Researcher",
+    "confidence": "sourced",
+    "maker": "Donna Marie L. Sarrosa",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "food-agriculture-33-fried-chicken-mercuries-group-nd-b",
+  "lane": "food-agriculture",
+  "type": "Restaurant",
+  "title": "33 Fried Chicken (second fixture)",
+  "artist": "Mercuries Group",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "food-agriculture-33-fried-chicken-mercuries-group-nd-1-b",
+    "role": "Operator",
+    "confidence": "sourced",
+    "maker": "Mercuries Group",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "travel-hospitality-2-fevrier-radisson-blu-1980-b",
+  "lane": "travel-hospitality",
+  "type": "Hotel",
+  "title": "2 Février (second fixture)",
+  "artist": "Radisson Blu",
+  "year": 1980,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "travel-hospitality-2-fevrier-radisson-blu-1980-1-b",
+    "role": "Operator",
+    "confidence": "sourced",
+    "maker": "Radisson Blu",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "housing-cities-a-g-krishna-menon-a-g-krishna-menon-nd-b",
+  "lane": "housing-cities",
+  "type": "Urban planner",
+  "title": "A. G. Krishna Menon (second fixture)",
+  "artist": "A. G. Krishna Menon",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "housing-cities-a-g-krishna-menon-a-g-krishna-menon-nd-1-b",
+    "role": "Architect",
+    "confidence": "sourced",
+    "maker": "A. G. Krishna Menon",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "labor-work-a-j-muste-a-j-muste-nd-b",
+  "lane": "labor-work",
+  "type": "Labor leader",
+  "title": "A. J. Muste (second fixture)",
+  "artist": "A. J. Muste",
+  "year": 0,
+  "region": "Global / not stated",
+  "country": "",
+  "language": "",
+  "kind": "control",
+  "notes": [],
+  "credits": [
+   {
+    "id": "labor-work-a-j-muste-a-j-muste-nd-1-b",
+    "role": "Operator",
+    "confidence": "sourced",
+    "maker": "A. J. Muste",
+    "source": {
+     "label": "Wikidata",
+     "reference": "Credit statement",
+     "url": "https://www.wikidata.org/",
+     "sourceClass": "open-catalog",
+     "accessed": "2026-12-29"
+    }
+   }
+  ]
+ }
+]

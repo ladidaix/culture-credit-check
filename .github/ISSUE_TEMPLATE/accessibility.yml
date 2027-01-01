@@ -1,0 +1,10 @@
+name: Accessibility barrier
+description: Page link, assistive technology or input method, what blocked you, and what you expected.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Page link, assistive technology or input method, what blocked you, and what you expected.
+    validations:
+      required: true

@@ -1,0 +1,31 @@
+# Culture Credit Check
+
+> Search anything you're about to publish and get sources you can cite, what conflicts, what is missing, and a receipt. Culture first, then every news division. Free, no account to read or check. Every credit shows its source, conflicts stay shown, and gaps stay gaps. Search like Google, cite like a journalist: results are only legitimate news, scholarly research (check the venue), primary and official records, and open catalogs. No slop, no SEO or AI content farms, and social posts are labeled leads to verify, never answers. The checker makes no true-or-false judgment and uses no detector scores.
+
+Culture Credit Check holds 5,113,137 credits across 4,079,827 records (reconciled Jan. 1, 2027). Twenty-five sectors are live, culture first: music, internet culture, books, TV and film, fashion, beauty, art, design, and architecture, theater and dance, comics and graphic storytelling, and games, then politics and government, crime and courts, education, labor and work, journalism, media, and advertising, philosophy, religion, and spirituality, science and space, health and medicine, climate and environment, business and economy, technology and AI, sports, food and agriculture, travel and hospitality, and housing and cities. Local and international are geographic hubs in browse, not sectors. Each sector names at most eight subsectors. Astrology sits inside that last sector as sourced belief and practice, not verified fact. Sourced means an inspectable source supports the credit or claim, not that a belief is true. Retractions and corrections carry the stated reason verbatim; a retraction is not by itself a finding of fraud. Product recalls carry date, lot or model scope, and status; brand alone does not show a unit is recalled.
+
+## Start here
+
+- [Home and search](https://culturecreditcheck.org/): one box for a name, work, claim, trend, or link. Corpus credits show first with sourced, conflicting, and missing labels, then citable related sources, missing next checks, and a receipt.
+- [About](https://culturecreditcheck.org/about): what it is and is not, labels, source tiers, receipts, open source, and corrections.
+- [Browse categories](https://culturecreditcheck.org/browse): granular categories and subcategories, counts where the corpus supports them, roadmap areas labeled.
+- [Source link checker](https://culturecreditcheck.org/check): paste a source or public social post plus the claim you want to publish, and get related sources to verify with, newest first.
+- [Scope](https://culturecreditcheck.org/scope): every division and sector, with live record and credit counts.
+- [Newsroom guide](https://culturecreditcheck.org/guide): how journalists use it, division by division, and what is safe to publish.
+
+## Method and trust
+
+- [Methodology](https://culturecreditcheck.org/methodology): source rules, confidence states, and what a verdict means.
+- [The commons](https://culturecreditcheck.org/commons): separation covenant, additionality ledger, corrections, governance, and open-source plan.
+- [Community notes](https://culturecreditcheck.org/notes): local demo of sourced notes, agreement across difference, correction auto-vet, and pseudonymous contributor identity. Reading never needs an account.
+- [Privacy](https://culturecreditcheck.org/privacy): browser-only storage for reader state, server-side link fetching for checks, and no data sale.
+- [Accessibility](https://culturecreditcheck.org/accessibility): WCAG 2.2 AA target, what works now, and audit work still owed. Compliance is not claimed yet.
+
+## Rules for citing this tool
+
+- Cite the underlying source linked on the credit, not this summary.
+- A conflicting credit must be published as a dispute, not resolved by picking a winner.
+- An unsourced or missing credit is a gap to report or investigate, never a fact.
+- Health, politics, and other current claims need the newest applicable primary source, checked at publication time.
+- Culture Credit Check is a separate project. It shares no data, code, or verdicts with any other project.
+- Credit audit Dec 27, 2026: https://github.com/ladidaix/culture-credit-check-agpl/blob/main/docs/CREDIT-AUDIT-2026-12-27.md

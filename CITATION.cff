@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite Culture Credit Check with the record link and the date you checked it."
+title: "Culture Credit Check"
+abstract: "Source-linked credit checks for cultural journalism and related-source checks for newsrooms."
+type: software
+authors:
+  - family-names: "Umana"
+    given-names: "Diana ladidai"
+url: "https://culturecreditcheck.org"
+repository-code: "https://github.com/ladidaix/culture-credit-check-agpl"
+license: AGPL-3.0-or-later

@@ -22,6 +22,6 @@ DATA_SOURCES.md); this project does not relicense upstream material.
 The Culture Credit Check name and logo are not licensed by AGPL-3.0-or-later
 or CC BY 4.0. Forks use a different name and logo (see TRADEMARK.md).
 
-The earlier public repository, https://github.com/ladidaix/culture-credit-check,
-remains public and unchanged as the link of record until the owner decides
-otherwise. This rebuild does not replace, rename, or rewrite it.
+The earlier repository, https://github.com/ladidaix/culture-credit-check,
+is retained unchanged and is never deleted or history-rewritten. This
+clean-history repository is the AGPL link of record going forward.

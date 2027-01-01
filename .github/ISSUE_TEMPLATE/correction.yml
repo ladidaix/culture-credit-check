@@ -1,0 +1,10 @@
+name: Correction or right of reply
+description: Record or claim link, what's wrong, and an https source that supports the correction. Credited and disputed people may reply here.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Record or claim link, what's wrong, and an https source that supports the correction. Credited and disputed people may reply here.
+    validations:
+      required: true

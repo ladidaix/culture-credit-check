@@ -1,0 +1,10 @@
+name: Beta feedback
+description: Your role, the dated task you ran, time taken, errors caught or missed, and whether you'd use it on deadline.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Your role, the dated task you ran, time taken, errors caught or missed, and whether you'd use it on deadline.
+    validations:
+      required: true
