@@ -6,7 +6,7 @@ https://rjionline.org/frequently-asked-questions/
 
 Done: eligible individual applicant, practical resource for journalists and
 communities, free with no account, immediately available to any journalist in
-the United States and global beyond that, eleven divisions with culture first,
+the United States and global beyond that, twenty-five sectors and counting, culture first, with local and international as geographic hubs,
 source-linked receipts, corrections packet, commons page, test suite, CI, and public open-source release with AGPL-3.0-or-later code and CC BY 4.0 original data.
 
 Planned and labeled as planned: named beta cohort with external testing, paid advisory board,

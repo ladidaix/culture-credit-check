@@ -34,8 +34,7 @@ Source:      https://github.com/ladidaix/culture-credit-check-agpl
 ## What it does
 
 1. Use one search box for a name, work, claim, trend, or link across twenty-five
-   sectors, culture first: ten culture sectors (music, internet culture, books, TV and film, fashion, beauty, art, design, and architecture, theater and dance, comics and graphic storytelling, and games),
-   then politics and government, crime and courts, education, labor and work, journalism, media, and advertising, philosophy, religion, and spirituality, science and space, health and medicine, climate and environment, business and economy, technology and AI, sports, food and agriculture, travel and hospitality, and housing and cities. Local and international are geographic hubs in browse, not
+   sectors and counting, culture first: music, internet culture, books, TV and film, fashion, beauty, art, design, and architecture, theater and dance, comics and graphic storytelling, games, politics and government, crime and courts, education, labor and work, journalism, media, and advertising, philosophy, religion, and spirituality, science and space, health and medicine, climate and environment, business and economy, technology and AI, sports, food and agriculture, travel and hospitality, and housing and cities. Fashion and beauty stay separate. Local and international are geographic hubs in browse, not
    sectors. Astrology sits inside philosophy, religion, and spirituality as
    sourced belief and practice, not verified fact.
 2. See every credit claim with its source, source class, recorded date, and

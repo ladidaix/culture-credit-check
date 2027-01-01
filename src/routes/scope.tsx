@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 
 const TITLE = `Scope | ${APP_NAME}`;
 const DESCRIPTION =
-  "What Culture Credit Check covers and what it doesn't: twenty-five sectors, culture first, local and international as geographic hubs, global sources, and non-goals.";
+  "What Culture Credit Check covers and what it doesn't: twenty-five sectors and counting, culture first, local and international as geographic hubs, global sources, and non-goals.";
 
 export const Route = createFileRoute("/scope")({
   head: () => ({
@@ -50,7 +50,7 @@ function Scope() {
           What this tool covers
         </h1>
         <p className="mt-7 text-lg text-muted-foreground">
-          {APP_SUBTITLE}. Music is the flagship. Twenty-five sectors are live, culture first, each with at most eight named subsectors. Local and international are geographic hubs across sectors, not sectors of their own. Astrology sits inside philosophy, religion, and spirituality as sourced belief and practice, not verified fact.
+          {APP_SUBTITLE}. Music is the flagship. Twenty-five sectors and counting are live, culture first, each with at most eight named subsectors. Local and international are geographic hubs across sectors, not sectors of their own. Astrology sits inside philosophy, religion, and spirituality as sourced belief and practice, not verified fact.
         </p>
       </header>
 

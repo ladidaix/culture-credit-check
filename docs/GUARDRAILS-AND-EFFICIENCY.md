@@ -26,7 +26,7 @@ Any failure: do not push. Rollback: `git revert HEAD`, push revert, verify live 
 Four seats Claude, ChatGPT, Gemini, Copilot, personal accounts, never Grok. Ask: tighten guardrails, efficiency depth vs breadth, error risks. Blocked seat reported blocked, never simulated. Filter through ladi taste: clean, branded, no amateur, integrity over count.
 
 ## Capacity split, ladi direction Dec 30, 2026
-Half build capacity stays current: day-of news, releases, recalls, and corrections across all 25 sectors, so product remains current, not just backlog catalog. Half backlog depth.
+Half build capacity stays current: day-of news, releases, recalls, and corrections across all 25 sectors and counting, so product remains current, not just backlog catalog. Half backlog depth.
 Priority window now until 3 AM ET Dec 31, 2026: focus day-of/current plus Dec 2020 to today coverage across industries/sectors first, audit counts by sector and year, import legitimate current/recent first, then switch gears to backlog. Integrity slow and clean overrides speed.
 
 ## No blind imports, international coverage

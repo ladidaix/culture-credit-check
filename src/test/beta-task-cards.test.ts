@@ -9,15 +9,16 @@ describe("beta task cards", () => {
     const divisions = [
       "Culture and entertainment",
       "Politics and government",
-      "Science and health",
+      "Science and space",
+      "Health and medicine",
       "Business and economy",
       "Climate and environment",
       "Technology and AI",
       "Education",
       "Crime and courts",
       "Sports",
-      "Local and community",
-      "World",
+      "Local hub",
+      "International hub",
     ];
     let last = -1;
     for (const division of divisions) {

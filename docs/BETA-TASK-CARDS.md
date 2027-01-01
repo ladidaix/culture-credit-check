@@ -1,7 +1,10 @@
 # Beta task cards
 
-Seeded tasks for the beta pressure test. Each tester runs the culture card
-first, then one card from their own desk. Time the usual method first, then
+Seeded tasks for the beta pressure test across twenty-five sectors and
+counting, culture first. These cards sample desks rather than listing every
+sector. Fashion and beauty stay separate, and local and international are
+geographic hubs across sectors, not sectors of their own. Each tester runs
+the culture card first, then one card from their own desk. Time the usual method first, then
 time Culture Credit Check, then compare which names changed.
 
 Every card asks the same three closing questions:
@@ -28,7 +31,14 @@ publish. Check that primary-source leads, like Congress.gov, the Federal
 Register, or election officials, come before reporting, with dates, and
 that superseded material is labeled instead of ranked as current.
 
-## Science and health
+## Science and space
+
+Paste a research, discovery, or space post. Check that researcher, study,
+institute, journal, and mission credits stay separate, and that preprints,
+retractions, and corrections are labeled rather than flattened into settled
+work.
+
+## Health and medicine
 
 Paste a disease or vaccine post. Check that current agency guidance and
 scholarly studies (check the venue) list newest first, that preprints and retractions are
@@ -73,13 +83,13 @@ Paste a post about a record, stat, or team founder. Check whether the stat
 is official, preliminary, or later corrected, and that a fan account is
 never treated as the record book.
 
-## Local and community
+## Local hub
 
 Paste a post about a city council, zoning, or local institution decision.
 Check the meeting date, whether the item was discussed, tabled, or
 approved, and who founded the local paper or institution.
 
-## World
+## International hub
 
 Paste a post about a ceasefire, sanctions, or an international body.
 Compare timestamps across outlets, check primary documents from the places

@@ -5,11 +5,11 @@
  * entry bundle. `records.ts` re-exports every name below.
  */
 /**
- * Twenty-five sectors, culture first. Local and international are
+ * Twenty-five sectors and counting, culture first. Local and international are
  * geographic hubs, not sectors.
  */
 export const CULTURE_LANES = ["music","internet-culture","books","tv-film","fashion","beauty","art-design-architecture","theater-dance","comics-graphic-storytelling","games"] as const;
-export const DIVISION_LANES = ["politics-government","science-space","health-medicine","business-economy","climate-environment","technology-ai","education","crime-courts","sports","food-agriculture","travel-hospitality","housing-cities","labor-work","journalism-media-advertising","philosophy-religion-spirituality"] as const;
+export const DIVISION_LANES = ["politics-government","crime-courts","education","labor-work","journalism-media-advertising","philosophy-religion-spirituality","science-space","health-medicine","climate-environment","business-economy","technology-ai","sports","food-agriculture","travel-hospitality","housing-cities"] as const;
 /** Old sector slugs stay readable as aliases. Local and international are
  * geographic hubs in browse, not sectors; their records live in the
  * sector that matches the work. */

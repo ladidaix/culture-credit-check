@@ -11,7 +11,7 @@ const n = (label: string, children?: TaxonomyNode[]): TaxonomyNode => ({ label, 
 const lane = (label: string, laneId: Lane, children: TaxonomyNode[]): TaxonomyNode => ({ label, lane: laneId, children });
 const hub = (label: string, children: TaxonomyNode[]): TaxonomyNode => ({ label, hub: true, children });
 
-/** Twenty-five sectors, each with at most eight named subsectors.
+/** Twenty-five sectors and counting, each with at most eight named subsectors.
  * Local and international are geographic hubs, not sectors. */
 export const TAXONOMY: TaxonomyNode[] = [
   n("Culture and arts", [

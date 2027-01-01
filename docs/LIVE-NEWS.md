@@ -14,7 +14,7 @@ publisher RSS feeds in real time and shows dated headlines as
   shown or stored, and every lead links back to the publisher.
 - Only the hardcoded allowlist in `src/lib/live-news.ts` is fetched:
   general feeds (BBC News, NPR, The Guardian, The New York Times,
-  Al Jazeera, ProPublica) plus sector feeds across all 25 sectors,
+  Al Jazeera, ProPublica) plus sector feeds across all 25 sectors and counting,
   or a culture core when no sector is detected. At most 16 feeds
   per pull.
 - No user URL is fetched, so there is no scraping and no SSRF

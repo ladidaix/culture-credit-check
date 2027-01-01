@@ -2,6 +2,13 @@
 
 ## Jan 1, 2027
 
+0. Sector copy correction, Jan. 1, 2027: verified 25 live sectors and
+   counting, culture first, across taxonomy, scope, browse, guide,
+   related-source divisions, README, llms.txt, and application docs.
+   Fashion and beauty stay separate. Local and international are
+   geographic hubs across sectors, not sectors of their own. Scope and
+   related-source lists now follow taxonomy order.
+
 0. Coverage tranche, Jan. 1, 2027: merged the clean coverage prep
    only, 96,814 new credits (90,408 new records, 5,568 credits
    appended to existing records) from Wikidata stated relations and

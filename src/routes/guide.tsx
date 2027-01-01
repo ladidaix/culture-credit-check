@@ -17,20 +17,31 @@ export const Route = createFileRoute("/guide")({
 const DIVISIONS: [string, string, string][] = [
   ["Music", "Who wrote, produced, or played on this record?", "Each credit with its source, conflicts side by side, and a credits block that never hides a dispute."],
   ["Internet culture", "Who started this trend, format, or meme?", "The originator credit and its source, so you don't credit the loudest account."],
-  ["Books", "Who wrote or translated this, and which edition am I citing?", "Author and translator credits with catalog sources you can link."],
+  ["Books", "Who wrote or translated this, and which edition am I citing?", "Author, translator, illustrator, and editor credits with catalog sources you can link."],
   ["TV and film", "Who directed, wrote, or created this?", "Screen credits beyond the title and year, each tied to a source."],
   ["Fashion", "Who founded or designed this house or collection?", "Founder and designer credits, kept separate from beauty."],
   ["Beauty", "Who founded this brand, and what's actually sourced?", "Founder credits with sources, kept separate from fashion. Disclosure and efficacy stay separate questions."],
+  ["Art, design, and architecture", "Who made, designed, or built this?", "Maker, designer, architect, museum, and collection credits, with attributed to never flattened into made by."],
+  ["Theater and dance", "Who wrote, directed, choreographed, or performed this?", "Playwright, director, choreographer, actor, dancer, and company credits, sourced role by role."],
+  ["Comics and graphic storytelling", "Who wrote, drew, or published this?", "Writer, artist, illustrator, and publisher credits stay separate."],
+  ["Games", "Who designed, developed, or published this game?", "Designer, developer, studio, and publisher credits stay separate."],
   ["Politics and government", "What does the official record say?", "Primary-source leads like Congress.gov and the Federal Register first, then reputable reporting, with dates."],
-  ["Science and health", "Is this disease or vaccine claim current?", "Current agency guidance and scholarly studies (check the venue), newest first. Older sources stay only when they're still applicable, and they're labeled that way."],
-  ["Business and economy", "Who founded this company, and what do filings say?", "Founder credits separate from current leadership, plus filing and data leads."],
+  ["Crime and courts", "Who decided this case, and what does the record say?", "Judge credits and court-record leads, with allegations kept separate from findings."],
+  ["Education", "Who founded this school or program?", "Founder, professor, teacher, library, and institution credits with catalog sources."],
+  ["Labor and work", "Who organized, led, or represented these workers?", "Union, labor leader, workplace, wage, strike, and safety credits from inspectable records."],
+  ["Journalism, media, and advertising", "Who reported, edited, published, or advertised this?", "Journalist, editor, outlet, media company, and agency credits, with corrections kept visible."],
+  ["Philosophy, religion, and spirituality", "Who wrote, taught, led, or practiced this?", "Philosopher, theologian, clergy, astrologer, organization, and sacred-text credits. Belief and practice are sourced claims, never verified fact."],
+  ["Science and space", "Who did this research, and has it been corrected?", "Researcher, study, institute, journal, mission, retraction, and correction credits. Scholarly research means check the venue."],
+  ["Health and medicine", "Is this disease or vaccine claim current?", "Current agency guidance and scholarly studies (check the venue), newest first. Older sources stay only when they're still applicable, and they're labeled that way."],
   ["Climate and environment", "Who's behind this campaign or claim?", "Founder and organization credits with sources, plus agency leads."],
+  ["Business and economy", "Who founded this company, and what do filings say?", "Founder credits separate from current leadership, plus filing and data leads."],
   ["Technology and AI", "Who built this, and is this content labeled?", "Designer and developer credits, plus authenticity evidence states. No detector scores, ever."],
-  ["Education", "Who founded this school or program?", "Founder credits with catalog sources."],
-  ["Crime and courts", "Who decided this case, and what does the record say?", "Judge credits and court-record leads, with care for private people."],
-  ["Sports", "Who founded this team or league?", "Founder credits with sources."],
-  ["Local and community", "Who started this local paper or institution?", "Founder credits that keep local history named and sourced."],
-  ["World", "Who founded this international body?", "Founder credits with sources, global by default, not America-centric."],
+  ["Sports", "Who founded this team or league?", "Founder, athlete, coach, official, venue, and competition credits with sources."],
+  ["Food and agriculture", "Who grew, made, cooked, or sold this?", "Chef, restaurant, farmer, producer, brand, and food-safety credits stay separate."],
+  ["Travel and hospitality", "Who owns, operates, or hosts this place?", "Hotel, airline, tourism, guide, destination, and landmark credits, with hosted or paid claims labeled by source."],
+  ["Housing and cities", "Who designed, built, owns, or runs this place?", "Architect, planner, developer, landlord, housing association, and transit credits stay separate."],
+  ["Local hub", "Who started this local paper or institution?", "A geographic hub across sectors, not a sector of its own. Founder credits keep local history named and sourced."],
+  ["International hub", "Who founded this international body?", "A geographic hub across sectors, not a sector of its own. Founder credits with sources, global by default, not America-centric."],
 ];
 
 function Guide() {
@@ -121,11 +132,10 @@ function Guide() {
       </ol>
 
       <h2 className="mt-12 border-t border-foreground pt-6 text-2xl font-semibold">
-        What you'd check, division by division
+        What you'd check, sector by sector
       </h2>
       <p className="mt-3 text-lg text-muted-foreground">
-        Culture comes first, because that's where credit gets erased fastest. The same workflow
-        covers every news division.
+        Twenty-five sectors and counting are live, culture first, because that's where credit gets erased fastest. Fashion and beauty stay separate. Local and international are geographic hubs across sectors, not sectors of their own.
       </p>
       <dl className="mt-4 divide-y divide-border">
         {DIVISIONS.map(([name, question, answer]) => (
