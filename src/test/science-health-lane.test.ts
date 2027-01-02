@@ -13,9 +13,9 @@ describe("science and space and health and medicine sectors", () => {
   it("exposes the science roles as search filters", () => {
     for (const role of ["Author","Founder","Editor-in-chief","Discoverer or inventor","Researcher","Attributed maker"]) expect(ROLES).toContain(role);
   });
-  it("names ten subsectors per live sector", () => {
+  it("names twelve subsectors per live sector", () => {
     const lanes = TAXONOMY.flatMap((n) => n.children ?? []).filter((n) => n.lane);
-    for (const lane of lanes) expect(lane.children?.length ?? 0).toBe(10);
+    for (const lane of lanes) expect(lane.children?.length ?? 0).toBe(12);
     const health = lanes.find((n) => n.lane === "health-medicine");
     expect(health?.children?.map((n) => n.label)).toContain("Clinical trials");
   });

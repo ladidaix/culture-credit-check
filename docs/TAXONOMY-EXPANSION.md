@@ -101,3 +101,37 @@ law apart from crime, military, geography, history, and language.
   Thin sectors (beauty first, then food) still need corpus depth, and
   international and other-language share is a corpus target, not a
   taxonomy claim.
+
+## Jan. 2, 2027 pass: twelve subsectors, facets, promotion audit
+
+Owner direction: keep building sectors and subsectors, Google for
+journalists. Live sectors now name twelve subsectors each (300 total).
+The two added per sector use deadline search language: full credits,
+liner notes, and personnel; who directed, wrote, and produced it;
+original source and first report; charges, verdicts, and outcomes;
+owners, executives, and filings; and similar who-did-what phrasing.
+
+Facets now show in browse and layer over every sector: country and
+region, language, role, source class, Sourced/Conflicting/Missing
+label, and year. Values come only from stated source fields.
+
+Promotion audit, Jan. 2, 2027, by stated record type in the corpus.
+Slices over 1,000 credits, still inside parent counts, no new claim:
+photography and visual media about 37,162 credits (photograph and
+photographer types); law and the legal system about 51,524 (legal
+professional and legal case); transportation and mobility about
+14,707 (railway station, airport, airline, ship, and related types,
+mostly in travel and hospitality); money and personal finance about
+9,549; consumer products and retail about 4,804 (recall types);
+weather, disasters, and emergencies about 1,939; museums, heritage,
+and archives about 1,733. Below the bar by type alone: animals, pets,
+and nature about 854; energy and utilities about 312; history and
+biography about 332; space and astronomy about 32 by type, because
+space records sit under scholarly and researcher types.
+
+No roadmap sector was promoted in this pass. The locked rule stands:
+panel check before the first promotion batch and before any claim
+stronger than twenty-five sectors and counting plus the labeled
+roadmap. Photography and law are the first promotion candidates for
+that panel, with explicit record mapping, IDs unchanged, parent slug
+kept as alias, live-news feeds checked, and counts reconciled.

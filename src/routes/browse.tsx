@@ -1,12 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { LANE_COUNTS, TOTAL_CREDITS, TOTAL_RECORDS } from "@/lib/corpus-stats";
-import { TAXONOMY, type TaxonomyNode } from "@/lib/taxonomy";
+import { TAXONOMY, TAXONOMY_FACETS, type TaxonomyNode } from "@/lib/taxonomy";
 
 export const Route = createFileRoute("/browse")({
   head: () => ({ meta: [
     { title: "Browse categories | Culture Credit Check" },
-    { name: "description", content: "Browse Culture Credit Check across twenty-five sectors and counting, each with ten subsectors, plus local and international geographic hubs." },
+    { name: "description", content: "Browse Culture Credit Check across twenty-five sectors and counting, each with twelve subsectors, plus local and international geographic hubs." },
   ] }),
   component: Browse,
 });
@@ -59,7 +59,7 @@ function Browse() {
           );
         })}
       </ul>
-      <p role="status" className="sr-only">{visible.length} {visible.length === 1 ? "category" : "categories"} shown</p>
+      <section aria-label="Facets" className="mt-8 border-t-2 border-[#f3c6d8] pt-5"><h2 className="text-2xl font-semibold">Narrow like Google, cite like a journalist</h2><p className="mt-2 text-muted-foreground">Facets layer over every sector, so granularity grows without a wall of categories. Values come only from stated source fields, never guessed.</p><ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{TAXONOMY_FACETS.map((f)=>(<li key={f.label} className="border border-[#f3c6d8] p-4"><span className="font-semibold">{f.label}</span><span className="mt-1 block text-sm text-muted-foreground">{f.note}</span></li>))}</ul></section><p role="status" className="sr-only">{visible.length} {visible.length === 1 ? "category" : "categories"} shown</p>
       {!visible.length ? <p className="py-8 text-muted-foreground">No category matches. Try a shorter word, or search the whole tool from the homepage.</p> : null}
     </article>
   );

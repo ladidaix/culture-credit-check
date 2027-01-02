@@ -27,7 +27,7 @@ describe("taxonomy", () => {
     }
     const lanes = TAXONOMY.flatMap((n) => n.children ?? []).filter((n) => n.lane);
     expect(lanes).toHaveLength(25);
-    for (const lane of lanes) expect(lane.children?.length ?? 0).toBe(10);
+    for (const lane of lanes) expect(lane.children?.length ?? 0).toBe(12);
   });
   it("maps twenty-three roadmap expansion sectors to live parents, ten subsectors each", () => {
     expect(EXPANSION_SECTORS).toHaveLength(23);
