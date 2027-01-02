@@ -12,10 +12,10 @@ import { TAXONOMY } from "@/lib/taxonomy";
  */
 describe("beauty and fashion lanes", () => {
   it("holds sourced depth comparable to the other divisions", () => {
-    expect(LANE_COUNTS["beauty"].credits).toBe(29348);
-    expect(LANE_COUNTS["beauty"].records).toBe(28687);
-    expect(LANE_COUNTS["fashion"].credits).toBe(68032);
-    expect(LANE_COUNTS["fashion"].records).toBe(54643);
+    expect(LANE_COUNTS["beauty"].credits).toBe(29349);
+    expect(LANE_COUNTS["beauty"].records).toBe(28688);
+    expect(LANE_COUNTS["fashion"].credits).toBe(68033);
+    expect(LANE_COUNTS["fashion"].records).toBe(54644);
     // Beauty is the thinnest sector again after the Dec 27, 2026
     // technology and AI depth pass took that sector to 36,553 credits.
     expect(LANE_COUNTS["beauty"].credits).toBeLessThan(

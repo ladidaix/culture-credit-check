@@ -11,8 +11,8 @@ import { TAXONOMY } from "@/lib/taxonomy";
  */
 describe("crime and courts lane", () => {
   it("holds sourced depth comparable to the other divisions", () => {
-    expect(LANE_COUNTS["crime-courts"].credits).toBe(60303);
-    expect(LANE_COUNTS["crime-courts"].records).toBe(52361);
+    expect(LANE_COUNTS["crime-courts"].credits).toBe(60304);
+    expect(LANE_COUNTS["crime-courts"].records).toBe(52362);
     // Politics passed crime and courts in its Dec 27, 2026 depth pass.
     expect(LANE_COUNTS["politics-government"].credits).toBeGreaterThan(
       LANE_COUNTS["crime-courts"].credits,

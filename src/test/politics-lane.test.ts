@@ -11,8 +11,8 @@ import { TAXONOMY } from "@/lib/taxonomy";
  */
 describe("politics and government lane", () => {
   it("holds sourced depth comparable to the other divisions", () => {
-    expect(LANE_COUNTS["politics-government"].credits).toBe(111840);
-    expect(LANE_COUNTS["politics-government"].records).toBe(95189);
+    expect(LANE_COUNTS["politics-government"].credits).toBe(111842);
+    expect(LANE_COUNTS["politics-government"].records).toBe(95191);
     expect(LANE_COUNTS["politics-government"].credits).toBeGreaterThan(
       LANE_COUNTS["crime-courts"].credits,
     );

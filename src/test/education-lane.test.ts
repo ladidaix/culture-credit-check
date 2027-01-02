@@ -15,8 +15,8 @@ import { TAXONOMY } from "@/lib/taxonomy";
  */
 describe("education sector", () => {
   it("holds sourced depth comparable to the other divisions", () => {
-    expect(LANE_COUNTS["education"].credits).toBe(77366);
-    expect(LANE_COUNTS["education"].records).toBe(64480);
+    expect(LANE_COUNTS["education"].credits).toBe(77367);
+    expect(LANE_COUNTS["education"].records).toBe(64481);
     // News depth two (Dec 28, 2026) took politics past this sector.
     expect(LANE_COUNTS["politics-government"].credits).toBeGreaterThan(
       LANE_COUNTS["education"].credits,

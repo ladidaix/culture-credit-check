@@ -1309,5 +1309,5 @@ original titles kept, country never guessed. Beauty gained only 2 of
 those credits; its book-subject pool is effectively exhausted. Same
 licenses and attribution rules as the slices above.
 
-Catalog: 5,319,398 credits across 4,268,012 records. Zero duplicate
+Catalog: 5,319,425 credits across 4,268,039 records. Zero duplicate
 claims corpus-wide. A region is never guessed from a name.

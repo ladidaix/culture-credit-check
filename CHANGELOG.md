@@ -2,6 +2,13 @@
 
 ## Jan 2, 2027
 
+0. Daily source sweep, Jan. 2, 2027: 27 publisher RSS headline and
+   byline metadata records, one for each of the 25 sectors plus local
+   and international hubs, from vetted publisher feeds. Metadata only,
+   headline claims not independently verified, country never guessed,
+   zero duplicate claims. Corpus at 5,319,425 credits across
+   4,268,039 records.
+
 0. Overnight tranche, Jan. 2, 2027: current imports half, backlog
    depth half. ClinicalTrials.gov facility field for trials starting
    2025 to 2026, pages 76 to 83 at pageSize 1000, 24,648 new facility

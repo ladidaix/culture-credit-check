@@ -11,8 +11,8 @@ import { LANES, ROLES } from "@/lib/credit-constants";
  */
 describe("climate and environment lane", () => {
   it("holds sourced depth comparable to the other divisions", () => {
-    expect(LANE_COUNTS["climate-environment"].credits).toBe(62252);
-    expect(LANE_COUNTS["climate-environment"].records).toBe(53420);
+    expect(LANE_COUNTS["climate-environment"].credits).toBe(62253);
+    expect(LANE_COUNTS["climate-environment"].records).toBe(53421);
     // Climate passed politics and fashion in the Dec 28, 2026 pass;
     // beauty is now the thinnest sector, then sports.
     // News depth two (Dec 28, 2026) took politics past this sector.

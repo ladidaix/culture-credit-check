@@ -15,8 +15,8 @@ import { TAXONOMY } from "@/lib/taxonomy";
  */
 describe("technology and AI sector", () => {
   it("holds sourced depth comparable to the other divisions", () => {
-    expect(LANE_COUNTS["technology-ai"].credits).toBe(71162);
-    expect(LANE_COUNTS["technology-ai"].records).toBe(44984);
+    expect(LANE_COUNTS["technology-ai"].credits).toBe(71163);
+    expect(LANE_COUNTS["technology-ai"].records).toBe(44985);
     // arXiv source pass (Dec 28, 2026) took this sector past politics.
     expect(LANE_COUNTS["beauty"].credits).toBeLessThan(
       LANE_COUNTS["technology-ai"].credits,

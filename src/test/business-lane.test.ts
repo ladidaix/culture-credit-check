@@ -13,8 +13,8 @@ import { TAXONOMY } from "@/lib/taxonomy";
  */
 describe("business and economy lane", () => {
   it("holds sourced depth comparable to the other divisions", () => {
-    expect(LANE_COUNTS["business-economy"].credits).toBe(76486);
-    expect(LANE_COUNTS["business-economy"].records).toBe(67460);
+    expect(LANE_COUNTS["business-economy"].credits).toBe(76487);
+    expect(LANE_COUNTS["business-economy"].records).toBe(67461);
     // Thin-sector depth (Dec 30, 2026) took education back past business.
     expect(LANE_COUNTS["education"].credits).toBeGreaterThan(
       LANE_COUNTS["business-economy"].credits,
