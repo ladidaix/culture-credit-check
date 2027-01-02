@@ -111,10 +111,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonical },
       { property: "og:site_name", content: "Culture Credit Check" },
+      { property: "og:locale", content: "en_US" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "canonical", href: canonical },
+      // Honest hreflang: English is the only published interface language
+      // today, so en and x-default point at the same URL. Add a locale
+      // here only when that locale route ships human-reviewed strings.
+      { rel: "alternate", hrefLang: "en", href: canonical },
+      { rel: "alternate", hrefLang: "x-default", href: canonical },
       {
         rel: "stylesheet",
         href: appCss,

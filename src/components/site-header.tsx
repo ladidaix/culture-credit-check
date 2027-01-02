@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { APP_NAME, APP_SUBTITLE, DATASET_NOTE, formatReceiptDate } from "@/lib/app-meta";
+import { TRANSLATE_NOTE } from "@/lib/translation";
 
 const navLink =
   "inline-flex min-h-11 shrink-0 items-center whitespace-nowrap border-b-2 border-transparent text-[13px] font-medium leading-none text-muted-foreground transition-colors hover:text-[#c2185b] sm:text-sm";
@@ -9,8 +10,7 @@ const navActive = { className: "border-[#c2185b] text-[#c2185b]" };
 export function SiteHeader() {
   // Today's date is only known in the browser, so the folio fills it in after the page loads.
   const [today, setToday] = useState<string | null>(null);
-  const [lang, setLang] = useState("en");
-  useEffect(() => { setToday(formatReceiptDate(new Date())); const saved = localStorage.getItem("ccc-lang"); const detected = saved || navigator.language?.slice(0,2) || "en"; setLang(detected); document.documentElement.lang = detected; }, []);
+  useEffect(() => { setToday(formatReceiptDate(new Date())); }, []);
 
   return (
     <header className="print:hidden">
@@ -19,7 +19,7 @@ export function SiteHeader() {
           <Link to="/" search={{}} className="flex min-h-11 min-w-0 items-stretch gap-3">
             <img src="/logo.webp?v=ccc3" alt="" width={56} height={56} className="aspect-square h-[46px] w-[46px] shrink-0 self-center object-cover" />
             <span className="flex min-w-0 flex-col justify-center">
-              <span className="whitespace-nowrap font-display text-[clamp(1.25rem,5.6vw,1.5rem)] font-semibold leading-none text-primary">
+              <span translate="no" className="notranslate whitespace-nowrap font-display text-[clamp(1.25rem,5.6vw,1.5rem)] font-semibold leading-none text-primary">
                 {APP_NAME}
               </span>
               <span className="mt-1 text-[13px] font-medium leading-snug text-[#c2185b]">{APP_SUBTITLE}</span>
@@ -44,7 +44,11 @@ export function SiteHeader() {
             <Link to="/scope" className={navLink} activeProps={navActive}>
               Scope
             </Link>
-          <label className="text-[13px] text-muted-foreground">Language <select aria-label="Language override" value={lang} onChange={(e)=>{setLang(e.target.value);localStorage.setItem("ccc-lang",e.target.value);document.documentElement.lang=e.target.value;}} className="min-h-11 bg-transparent font-medium text-foreground"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="ja">日本語</option><option value="zh">中文</option></select></label></nav>
+          <details className="relative text-[13px] text-muted-foreground">
+            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center font-medium text-foreground [&::-webkit-details-marker]:hidden">Translate</summary>
+            <p className="absolute right-0 z-50 mt-1 w-72 border border-border bg-background p-3 text-sm leading-relaxed text-foreground shadow-lg">{TRANSLATE_NOTE}</p>
+          </details>
+        </nav>
         </div>
         <div className="border-y border-[#f3c6d8] py-1.5 text-[13px] text-muted-foreground">Catalog of cultural credits with the source behind each name. Open the source before you publish.</div>
       </div>

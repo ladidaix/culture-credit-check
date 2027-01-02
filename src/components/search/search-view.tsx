@@ -613,7 +613,7 @@ function ResultRow({
           {String(index + 1).padStart(2, "0")}
         </span>
         <div className="min-w-0">
-          <h3 className="text-2xl font-semibold leading-tight [overflow-wrap:anywhere] group-hover:text-primary sm:text-3xl">
+          <h3 translate="no" className="notranslate text-2xl font-semibold leading-tight [overflow-wrap:anywhere] group-hover:text-primary sm:text-3xl">
             {record.title}
           </h3>
           <p className="eyebrow mt-2.5 text-muted-foreground">
@@ -674,10 +674,10 @@ function DeviceList({ id, title, records }: { id: string; title: string; records
                 replace
                 className="group block py-4"
               >
-                <span className="block truncate font-sans text-lg font-semibold group-hover:text-primary">
+                <span translate="no" className="notranslate block truncate font-sans text-lg font-semibold group-hover:text-primary">
                   {record.title}
                 </span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground">
+                <span translate="no" className="notranslate mt-1 block truncate text-sm text-muted-foreground">
                   {record.artist}
                 </span>
                 <span className={cn("mt-1.5 block text-sm font-semibold", VERDICT_TEXT[verdict.level])}>

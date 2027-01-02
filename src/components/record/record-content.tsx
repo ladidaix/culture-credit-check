@@ -9,6 +9,7 @@ import { EvidenceLeads, SourceIndependencePanel } from "@/components/record/evid
 import { ReceiptCard } from "@/components/record/receipt-card";
 import { getVerdict } from "@/lib/record-logic";
 import type { MusicRecord } from "@/lib/record-logic";
+import { recordLangTag } from "@/lib/translation";
 
 export function RecordBackLink() {
   return <Link to="/" search={(prev) => ({ ...prev, record: undefined, demo: undefined })} replace className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-[#c2185b] underline underline-offset-4"><ArrowLeft aria-hidden className="size-4" />Back to search</Link>;
@@ -24,8 +25,9 @@ export function RecordContent({ record }: { record: MusicRecord; demo: boolean }
       <div className="pt-5 print:hidden"><RecordBackLink /></div>
       <header className="border-b border-foreground pb-6 pt-4">
         <p className="eyebrow text-muted-foreground">{record.type} · {record.year || "Date not stated"}</p>
-        <h1 className="mt-2 text-4xl font-semibold leading-tight [overflow-wrap:anywhere]">{record.title}</h1>
-        <p className="mt-2 text-lg">{record.artist}</p>
+        <h1 translate="no" lang={recordLangTag(record.language)} className="notranslate mt-2 text-4xl font-semibold leading-tight [overflow-wrap:anywhere]">{record.title}</h1>
+        <p translate="no" className="notranslate mt-2 text-lg">{record.artist}</p>
+      {record.language ? <p className="mt-2 text-sm text-muted-foreground">Title and names as stated by the source. Source-stated language: <span translate="no" className="notranslate">{record.language}</span>. A browser translation is a reading aid, not a sourced credit.</p> : null}
       </header>
       <section aria-labelledby="verdict-heading" className="border-b border-border py-6">
         <h2 id="verdict-heading" className="eyebrow text-muted-foreground">Verdict</h2>
