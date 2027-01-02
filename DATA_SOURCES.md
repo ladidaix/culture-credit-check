@@ -1274,3 +1274,21 @@ licenses and attribution rules as the slices above.
 
 Catalog: 5,113,137 credits across 4,079,827 records. Zero duplicate
 claims corpus-wide. A region is never guessed from a name.
+
+Evening tranche, Jan. 1, 2027: ClinicalTrials.gov facility field for
+trials starting 2025 to 2026, pages 68 to 75 at pageSize 1000,
+26,469 new facility credits carrying the stated location country
+(country never guessed, region left not stated rather than inferred
+from country). A facility credit is a trial site credit, not lead
+sponsor or investigator credit. Open Library catalog author and
+translator fields under food and agriculture subjects at offsets
+800 to 1,500 and additional beauty subjects (makeup, hairdressing,
+perfume, skin care, and related subjects) at offsets 0 to 700,
+14,795 new credits after an any-sector overlap filter dropped
+8,754 candidates already credited in some sector; catalog language
+tags and original titles kept, country never guessed. Same licenses
+and attribution rules as the slices above. Live GitHub links updated
+to the renamed public repository, ladidaix/culture-credit-check.
+
+Catalog: 5,154,401 credits across 4,118,988 records. Zero duplicate
+claims corpus-wide. A region is never guessed from a name.

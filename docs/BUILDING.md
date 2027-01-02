@@ -3,7 +3,7 @@
 The build is fully open source and reproducible. There is no proprietary
 build wrapper, no hosted editor, and no account needed to build or run the
 site. Source of record:
-https://github.com/ladidaix/culture-credit-check-agpl (see
+https://github.com/ladidaix/culture-credit-check (see
 AGPL-REBUILD.md and POINTER-SWITCH.md for the domain switch status). The
 same commands work on a laptop, in GitHub CI, and on Vercel.
 
@@ -19,7 +19,7 @@ same commands work on a laptop, in GitHub CI, and on Vercel.
 
 ```sh
 git clone <this repository>
-cd culture-credit-check-agpl
+cd culture-credit-check
 bun install --frozen-lockfile   # or: npm install
 bun run dev                     # local dev server on port 8080
 bun run test                    # unit tests plus corpus verification

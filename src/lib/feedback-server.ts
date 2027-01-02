@@ -33,7 +33,7 @@ async function viaResend(apiKey: string, packet: string, replyEmail: string): Pr
 }
 
 async function viaGitHub(token: string, packet: string, replyEmail: string): Promise<boolean> {
-  const repo = process.env["FEEDBACK_GITHUB_REPO"] || "ladidaix/culture-credit-check-agpl";
+  const repo = process.env["FEEDBACK_GITHUB_REPO"] || "ladidaix/culture-credit-check";
   const res = await fetch(`https://api.github.com/repos/${repo}/issues`, {
     method: "POST",
     headers: {

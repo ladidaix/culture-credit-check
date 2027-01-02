@@ -2,6 +2,22 @@
 
 ## Jan 1, 2027
 
+0. Evening tranche, Jan. 1, 2027: ClinicalTrials.gov facility field
+   for trials starting 2025 to 2026, pages 68 to 75, 26,469 new
+   facility credits with stated location country (a facility credit
+   is a trial site credit, not sponsor or investigator credit); Open
+   Library author and translator fields for food and agriculture
+   subjects at offsets 800 to 1,500 and additional beauty subjects,
+   14,795 new credits after any-sector overlap filtering. Food and
+   agriculture rises to 65,902 credits; beauty stays
+   thinnest at 29,346 credits, because most beauty-subject
+   catalog rows were already credited in another sector and were
+   dropped, not double-counted. Country and language never guessed;
+   identity never inferred. Zero duplicate claims. Corpus at
+   5,154,401 credits across 4,118,988 records. Live GitHub links now
+   point at the renamed public repository,
+   ladidaix/culture-credit-check.
+
 0. Sector copy correction, Jan. 1, 2027: verified 25 live sectors and
    counting, culture first, across taxonomy, scope, browse, guide,
    related-source divisions, README, llms.txt, and application docs.

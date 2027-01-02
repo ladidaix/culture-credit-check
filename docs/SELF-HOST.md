@@ -1,8 +1,8 @@
 # Self-host and replication kit
 
 ```sh
-git clone https://github.com/ladidaix/culture-credit-check-agpl
-cd culture-credit-check-agpl
+git clone https://github.com/ladidaix/culture-credit-check
+cd culture-credit-check
 npm install
 npm run dev
 npm test

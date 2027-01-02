@@ -22,7 +22,7 @@ export function SiteFooter() {
             <Link to="/methodology" className={link}>Methodology</Link>
             <Link to="/methodology" className={link}>Sources</Link>
             <Link to="/browse" className={link}>Browse</Link>
-            <a href="https://github.com/ladidaix/culture-credit-check-agpl" className={link}>GitHub</a>
+            <a href="https://github.com/ladidaix/culture-credit-check" className={link}>GitHub</a>
             <span aria-hidden="true" className="w-full sm:hidden" />
             <Link to="/commons" className={link}>Open source</Link>
             <Link to="/accessibility" className={link}>Accessibility</Link>

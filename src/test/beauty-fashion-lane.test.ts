@@ -12,8 +12,8 @@ import { TAXONOMY } from "@/lib/taxonomy";
  */
 describe("beauty and fashion lanes", () => {
   it("holds sourced depth comparable to the other divisions", () => {
-    expect(LANE_COUNTS["beauty"].credits).toBe(29296);
-    expect(LANE_COUNTS["beauty"].records).toBe(28650);
+    expect(LANE_COUNTS["beauty"].credits).toBe(29346);
+    expect(LANE_COUNTS["beauty"].records).toBe(28687);
     expect(LANE_COUNTS["fashion"].credits).toBe(68032);
     expect(LANE_COUNTS["fashion"].records).toBe(54643);
     // Beauty is the thinnest sector again after the Dec 27, 2026

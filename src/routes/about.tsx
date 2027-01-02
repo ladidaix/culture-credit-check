@@ -45,7 +45,7 @@ function About() {
       </Section>
       <Section title="Open source and corrections">
         <p>Open source under AGPL-3.0-or-later. Corrections need a source, community notes need three independent sources to clear, and history never rewrites.</p>
-        <p><a href="https://github.com/ladidaix/culture-credit-check-agpl" className={link}>Open source on GitHub</a> · <Link to="/notes" className={link}>Community notes</Link> · <Link to="/commons" className={link}>The commons</Link> · <Link to="/feedback" className={link}>Beta feedback</Link></p>
+        <p><a href="https://github.com/ladidaix/culture-credit-check" className={link}>Open source on GitHub</a> · <Link to="/notes" className={link}>Community notes</Link> · <Link to="/commons" className={link}>The commons</Link> · <Link to="/feedback" className={link}>Beta feedback</Link></p>
       </Section>
     </article>
   );

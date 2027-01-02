@@ -378,7 +378,7 @@ export function SearchView({
             <Link to="/browse" className="inline-flex min-h-11 items-center font-medium hover:text-primary">Browse</Link>
             <Link to="/methodology" className="inline-flex min-h-11 items-center font-medium hover:text-primary">Sources</Link>
           </nav>
-          <a href="https://github.com/ladidaix/culture-credit-check-agpl" className="inline-flex min-h-11 items-center whitespace-nowrap font-medium hover:text-primary">GitHub</a>
+          <a href="https://github.com/ladidaix/culture-credit-check" className="inline-flex min-h-11 items-center whitespace-nowrap font-medium hover:text-primary">GitHub</a>
         </div>
         <div className="flex flex-1 flex-col items-center justify-center pb-10 pt-6 text-center">
           <img src="/logo.webp?v=ccc3" alt="" width={84} height={84} className="h-[84px] w-[84px]" />
@@ -402,7 +402,7 @@ export function SearchView({
             <Link to="/methodology" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-primary">Methodology</Link>
             <Link to="/methodology" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-primary">Sources</Link>
             <Link to="/browse" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-primary">Browse</Link>
-            <a href="https://github.com/ladidaix/culture-credit-check-agpl" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-primary">GitHub</a>
+            <a href="https://github.com/ladidaix/culture-credit-check" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-primary">GitHub</a>
             <span aria-hidden="true" className="w-full sm:hidden" />
             <Link to="/commons" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-primary">Open source</Link>
             <Link to="/accessibility" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-primary">Accessibility</Link>
