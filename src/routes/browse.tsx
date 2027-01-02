@@ -6,7 +6,7 @@ import { TAXONOMY, type TaxonomyNode } from "@/lib/taxonomy";
 export const Route = createFileRoute("/browse")({
   head: () => ({ meta: [
     { title: "Browse categories | Culture Credit Check" },
-    { name: "description", content: "Browse Culture Credit Check across twenty-five sectors and counting, each with at most eight subsectors, plus local and international geographic hubs." },
+    { name: "description", content: "Browse Culture Credit Check across twenty-five sectors and counting, each with ten subsectors, plus local and international geographic hubs." },
   ] }),
   component: Browse,
 });

@@ -3,7 +3,7 @@ import { LANES } from "@/lib/credit-constants";
 import { LANE_COUNTS } from "@/lib/corpus-stats";
 import { CULTURE_DIVISION_NOTE, SCOPE_FIELDS } from "@/lib/scope";
 import { NEWS_DIVISIONS } from "@/lib/source-check";
-import { TAXONOMY, taxonomyLanes } from "@/lib/taxonomy";
+import { EXPANSION_SECTORS, TAXONOMY, taxonomyLanes } from "@/lib/taxonomy";
 
 describe("taxonomy", () => {
   it("covers every lane once with reconciled counts", () => {
@@ -27,6 +27,16 @@ describe("taxonomy", () => {
     }
     const lanes = TAXONOMY.flatMap((n) => n.children ?? []).filter((n) => n.lane);
     expect(lanes).toHaveLength(25);
-    for (const lane of lanes) expect(lane.children?.length ?? 0).toBeLessThanOrEqual(8);
+    for (const lane of lanes) expect(lane.children?.length ?? 0).toBe(10);
+  });
+  it("maps twenty-three roadmap expansion sectors to live parents, ten subsectors each", () => {
+    expect(EXPANSION_SECTORS).toHaveLength(23);
+    for (const sector of EXPANSION_SECTORS) {
+      expect(sector.roadmap).toBe(true);
+      expect(sector.lane).toBeUndefined();
+      expect(LANES).toContain(sector.parentLane);
+      expect(sector.children).toHaveLength(10);
+    }
+    expect(25 + EXPANSION_SECTORS.length).toBe(48);
   });
 });
