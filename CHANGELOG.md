@@ -1,5 +1,25 @@
 # Changelog
 
+## Jan 2, 2027
+
+0. Overnight tranche, Jan. 2, 2027: current imports half, backlog
+   depth half. ClinicalTrials.gov facility field for trials starting
+   2025 to 2026, pages 76 to 83 at pageSize 1000, 24,648 new facility
+   credits with stated location country (a facility credit is a trial
+   site credit, not sponsor or investigator credit). Open Library
+   author fields for food and agriculture subjects at offsets 1,600
+   to 2,300 and beauty subjects at offsets 800 to 1,500, 14,698 new
+   credits after an any-sector overlap filter dropped 3,132
+   candidates already credited in some sector; catalog language tags
+   and original titles kept, country never guessed. Beauty gained
+   only 2 credits and stays thinnest at 29,348 credits: its Open
+   Library subject pool is effectively exhausted and needs a fresh
+   pool beyond book subjects. Food and agriculture rises to 80,598
+   credits. Zero duplicate claims. Corpus at 5,319,398 credits across
+   4,268,012 records. Next: facility pages 84 and on for 2025 to 2026
+   starts, then start year 2021 and earlier; food subjects at offsets
+   2,400 and on.
+
 ## Jan 1, 2027
 
 0. Evening tranche, Jan. 1, 2027: ClinicalTrials.gov facility field

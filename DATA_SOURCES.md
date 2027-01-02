@@ -1292,3 +1292,22 @@ to the renamed public repository, ladidaix/culture-credit-check.
 
 Catalog: 5,154,401 credits across 4,118,988 records. Zero duplicate
 claims corpus-wide. A region is never guessed from a name.
+
+Overnight tranche, Jan. 2, 2027: base corpus 5,280,052 credits across
+4,230,330 records after the Jan. 1 international language tranche
+(see docs/INTERNATIONAL-LANGUAGE-TRANCHE-2027-01-01.md).
+ClinicalTrials.gov facility field for trials starting 2025 to 2026,
+pages 76 to 83 at pageSize 1000, 24,648 new facility credits carrying
+the stated location country (country never guessed, region left not
+stated rather than inferred from country). A facility credit is a
+trial site credit, not lead sponsor or investigator credit. Open
+Library catalog author fields under food and agriculture subjects at
+offsets 1,600 to 2,300 and beauty subjects at offsets 800 to 1,500,
+14,698 new credits after an any-sector overlap filter dropped 3,132
+candidates already credited in some sector; catalog language tags and
+original titles kept, country never guessed. Beauty gained only 2 of
+those credits; its book-subject pool is effectively exhausted. Same
+licenses and attribution rules as the slices above.
+
+Catalog: 5,319,398 credits across 4,268,012 records. Zero duplicate
+claims corpus-wide. A region is never guessed from a name.
