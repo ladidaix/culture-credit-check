@@ -103,8 +103,8 @@ describe("corpus and export", () => {
     expect(status.cases).toBe(19);
     // Exact published totals; scripts/verify-corpus.mjs recounts the
     // ingested shards against these same aggregates on every test run.
-    expect(TOTAL_RECORDS).toBe(4118988);
-    expect(TOTAL_CREDITS).toBe(5154401);
+    expect(TOTAL_RECORDS).toBe(4230330);
+    expect(TOTAL_CREDITS).toBe(5280052);
     expect(Object.values(LANE_COUNTS).reduce((n, l) => n + l.records, 0)).toBe(TOTAL_RECORDS);
     expect(Object.values(LANE_COUNTS).reduce((n, l) => n + l.credits, 0)).toBe(TOTAL_CREDITS);
     expect(Object.values(REGION_COUNTS).reduce((n, c) => n + c, 0)).toBe(TOTAL_CREDITS);

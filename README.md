@@ -49,7 +49,7 @@ Source:      https://github.com/ladidaix/culture-credit-check
 4. Copy a dated receipt or a caveated credits block, and export records as CSV
    or JSON.
 
-The corpus holds 5,154,401 credits across 4,118,988 records as of Jan. 1, 2027, and
+The corpus holds 5,280,052 credits across 4,230,330 records as of Jan. 1, 2027, and
 a test reconciles those totals. Every sourced claim carries a source link.
 Missing and conflicting credits carry an honest note instead of a guess.
 
