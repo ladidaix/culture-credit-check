@@ -76,8 +76,16 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   );
 }
 
+const SITE_ORIGIN = "https://culturecreditcheck.org";
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  head: ({ matches }) => {
+    // One canonical per page, query strings stripped, so search and AI
+    // citation crawlers index the clean URL. See docs/AI-CRAWLERS.md.
+    const pathname = matches[matches.length - 1]?.pathname ?? "/";
+    const canonicalPath = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
+    const canonical = `${SITE_ORIGIN}${canonicalPath}`;
+    return {
     // Replace these placeholders with the app's name and description when first building the app.
     // Each content route, / included, must still set its own head(). Never add og:image or
     // twitter:image here: every page without its own would inherit the root's preview image.
@@ -101,9 +109,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Source-linked credit checks for cultural journalism. See the source behind every credit before you publish it.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: canonical },
+      { property: "og:site_name", content: "Culture Credit Check" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      { rel: "canonical", href: canonical },
       {
         rel: "stylesheet",
         href: appCss,
@@ -119,7 +130,26 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Public+Sans:wght@400;500;600;700&display=swap",
       },
     ],
-  }),
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "Culture Credit Check",
+          alternateName: "Source-linked credit checks for cultural journalism",
+          url: `${SITE_ORIGIN}/`,
+          description:
+            "Search anything you are about to publish and get sources you can cite, what conflicts, what is missing, and a receipt. Free, no account to read or check.",
+          inLanguage: "en",
+          isAccessibleForFree: true,
+          license: "https://www.gnu.org/licenses/agpl-3.0.html",
+          sameAs: ["https://github.com/ladidaix/culture-credit-check"],
+        }),
+      },
+    ],
+    };
+  },
   shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,

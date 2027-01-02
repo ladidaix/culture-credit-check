@@ -48,4 +48,28 @@ describe("discoverability files", () => {
     expect(sitemap).not.toContain("/queue");
     expect(read("robots.txt")).toContain("Sitemap: https://culturecreditcheck.org/sitemap.xml");
   });
+
+  it("robots welcomes search and citation crawlers and refuses training", () => {
+    const robots = read("robots.txt");
+    const groupFor = (token: string) => {
+      const groups = robots.split(/\n\s*\n/);
+      return groups.find((g) => new RegExp(`^User-agent: ${token}$`, "m").test(g)) ?? "";
+    };
+    for (const token of ["Googlebot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot", "ChatGPT-User", "Claude-User", "Perplexity-User"]) {
+      expect(groupFor(token), token).toContain("Allow: /");
+      expect(groupFor(token), token).toContain("ai-train=no");
+    }
+    for (const token of ["GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended", "CCBot", "meta-externalagent"]) {
+      expect(groupFor(token), token).toContain("Disallow: /");
+      expect(groupFor(token), token).not.toContain("\nAllow: /");
+    }
+    expect(robots).toContain("Disallow: /queue");
+  });
+
+  it("llms.txt states the citation policy and the no-training rule", () => {
+    const llms = read("llms.txt");
+    expect(llms).toMatch(/Model training is not permitted/);
+    expect(llms).toMatch(/ai-train=no/);
+    expect(llms).toMatch(/cite the underlying source/i);
+  });
 });

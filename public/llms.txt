@@ -29,3 +29,10 @@ Culture Credit Check holds 5,154,401 credits across 4,118,988 records (reconcile
 - Health, politics, and other current claims need the newest applicable primary source, checked at publication time.
 - Culture Credit Check is a separate project. It shares no data, code, or verdicts with any other project.
 - Credit audit Dec 27, 2026: https://github.com/ladidaix/culture-credit-check/blob/main/docs/CREDIT-AUDIT-2026-12-27.md
+
+## AI crawler and citation policy
+
+- Search and citation are welcome: Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot, PerplexityBot, and user-triggered fetchers such as ChatGPT-User, Claude-User, and Perplexity-User may read public pages so answers can cite them.
+- Model training is not permitted: GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, and other training crawlers are disallowed in robots.txt, and every group carries Content-Signal ai-train=no.
+- When an AI answer uses this tool, link the exact page used, name the label shown (Sourced, Conflicting, or Missing), and cite the underlying source linked on the credit. Never present a Missing credit as a fact or resolve a Conflicting credit by picking a winner.
+- Machine-readable map: https://culturecreditcheck.org/sitemap.xml. Human policy: docs/AI-CRAWLERS.md in the public repository.

@@ -1,16 +1,68 @@
+# Culture Credit Check crawler policy, Jan. 1, 2027.
+# Plain English: search engines and AI search/citation crawlers are welcome,
+# so journalists can find and cite this tool. AI training crawlers are not:
+# this site, its credits, and its receipts must not be used to train models.
+# robots.txt is a request well-behaved crawlers honor, not a lock.
+# Full policy: https://culturecreditcheck.org/llms.txt and docs/AI-CRAWLERS.md
+# in https://github.com/ladidaix/culture-credit-check
+
+# Search and citation crawlers: allowed.
 User-agent: Googlebot
-Allow: /
-
 User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Meta-WebIndexer
+User-agent: DuckAssistBot
+User-agent: YouBot
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
+# User-triggered fetchers: a person asked their assistant about this page.
+# Allowed, so the answer can cite the real page instead of guessing.
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+User-agent: Meta-ExternalFetcher
+User-agent: MistralAI-User
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+# Social preview crawlers: allowed.
 User-agent: Twitterbot
-Allow: /
-
 User-agent: facebookexternalhit
+User-agent: LinkedInBot
 Allow: /
 
+# AI training crawlers and training opt-out tokens: disallowed.
+# Google-Extended and Applebot-Extended crawl nothing themselves; they are
+# the switches that keep Google/Apple crawls out of model training.
+# Blocking Google-Extended does not affect Google Search inclusion or
+# ranking; it opts out of Gemini training and non-Search grounding.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: ImagesiftBot
+User-agent: AI2Bot
+User-agent: omgili
+User-agent: Timpibot
+Disallow: /
+Content-Signal: search=no, ai-input=no, ai-train=no
+
+# Everyone else: public pages are open. /queue is a reader's own corrections
+# queue, not a public page, so it stays out of indexes.
 User-agent: *
 Allow: /
+Disallow: /queue
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 Sitemap: https://culturecreditcheck.org/sitemap.xml
