@@ -2,7 +2,7 @@
 
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/License-AGPL--3.0--or--later-c2185b.svg?labelColor=3d0a1e)](LICENSE)
 [![Live site](https://img.shields.io/badge/Live-culturecreditcheck.org-c2185b.svg?labelColor=3d0a1e)](https://culturecreditcheck.org)
-[![Credits](https://img.shields.io/badge/Credits-5%2C154%2C401-c2185b.svg?labelColor=3d0a1e)](https://culturecreditcheck.org/scope)
+[![Credits](https://img.shields.io/badge/Credits-5%2C373%2C381-c2185b.svg?labelColor=3d0a1e)](https://culturecreditcheck.org/scope)
 [![Sectors](https://img.shields.io/badge/Sectors-25-c2185b.svg?labelColor=3d0a1e)](https://culturecreditcheck.org/scope)
 [![Methodology](https://img.shields.io/badge/Read-Methodology-c2185b.svg?labelColor=3d0a1e)](https://culturecreditcheck.org/methodology)
 [![The commons](https://img.shields.io/badge/Join-The_commons-c2185b.svg?labelColor=3d0a1e)](https://culturecreditcheck.org/commons)
@@ -49,7 +49,7 @@ Source:      https://github.com/ladidaix/culture-credit-check
 4. Copy a dated receipt or a caveated credits block, and export records as CSV
    or JSON.
 
-The corpus holds 5,319,425 credits across 4,268,039 records as of Jan. 2, 2027, and
+The corpus holds 5,373,381 credits across 4,320,727 records as of Jan. 2, 2027, and
 a test reconciles those totals. Every sourced claim carries a source link.
 Missing and conflicting credits carry an honest note instead of a guess.
 

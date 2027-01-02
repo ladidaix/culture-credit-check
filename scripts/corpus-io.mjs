@@ -9,7 +9,7 @@ import { readFile, writeFile, rm } from "node:fs/promises";
  * compact corpus object. A legacy single ingested-corpus.json is
  * still read if present, and removed on the next write.
  */
-export const CORPUS_SHARDS = 64; // 32 until Dec 30, 2026, when the largest shard reached 92.9 MB
+export const CORPUS_SHARDS = 128; // 64 until Jan 2, 2027, when the largest shard reached 89.6 MB
 const shardUrl = (i) => new URL(`../src/data/ingested-corpus-${i}.json`, import.meta.url);
 const legacyUrl = new URL("../src/data/ingested-corpus.json", import.meta.url);
 

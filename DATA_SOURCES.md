@@ -1311,3 +1311,21 @@ licenses and attribution rules as the slices above.
 
 Catalog: 5,319,425 credits across 4,268,039 records. Zero duplicate
 claims corpus-wide. A region is never guessed from a name.
+
+Morning tranche, Jan. 2, 2027: corpus re-sharded from 64 to 128
+ingested shards. ClinicalTrials.gov facility field: trials starting
+2025 to 2026 closed at page 83 at pageSize 1000 (no further page);
+trials starting 2021, pages 1 to 6, 27,850 new facility credits
+carrying the stated location country (country never guessed, region
+left not stated rather than inferred from country). A facility
+credit is a trial site credit, not lead sponsor or investigator
+credit. Open Library catalog author and translator fields under food
+and agriculture subjects at offsets 2,400 to 3,100 and games,
+internet culture, and climate and environment subjects at offsets 0
+to 700, 26,106 new credits after an any-sector overlap filter
+dropped 3,124 candidates already credited in some sector; catalog
+language tags and original titles kept, country never guessed. Same
+licenses and attribution rules as the slices above.
+
+Catalog: 5,373,381 credits across 4,320,727 records. Zero duplicate
+claims corpus-wide. A region is never guessed from a name.

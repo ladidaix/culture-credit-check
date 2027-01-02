@@ -36,7 +36,7 @@ describe("discoverability files", () => {
       expect(llms.toLowerCase()).toContain(division.toLowerCase());
     }
     expect(llms).toMatch(/no true-or-false judgment/);
-    expect(llms).toMatch(/5,319,425 credits across 4,268,039 records/);
+    expect(llms).toMatch(/5,373,381 credits across 4,320,727 records/);
     expect(llms).not.toMatch(/cantia/i);
   });
 

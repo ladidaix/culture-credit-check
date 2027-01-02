@@ -2,6 +2,27 @@
 
 ## Jan 2, 2027
 
+0. Morning tranche, Jan. 2, 2027: current imports half, backlog
+   depth half, and the corpus re-sharded from 64 to 128 ingested
+   shards (largest shard 89.6 MB, near the 90 MiB gate ceiling).
+   ClinicalTrials.gov facility field: the 2025 to 2026 start-year
+   axis closed at page 83 (no page 84), so the current half pivoted
+   to trials starting 2021, pages 1 to 6 at pageSize 1000, 27,850
+   new facility credits with stated location country (a facility
+   credit is a trial site credit, not sponsor or investigator
+   credit). Open Library author and translator fields for food and
+   agriculture subjects at offsets 2,400 to 3,100 and for games,
+   internet culture, and climate and environment subjects at
+   offsets 0 to 700, 26,106 new credits after an any-sector overlap
+   filter dropped 3,124 candidates already credited in some sector;
+   catalog language tags and original titles kept, country never
+   guessed. Beauty stays thinnest; its book-subject pool is
+   exhausted and needs a fresh pool beyond book subjects. Zero
+   duplicate claims. Corpus at 5,373,381 credits across 4,320,727
+   records. Next: facility pages 7 and on for 2021 starts, then
+   2020 and earlier; food subjects at offsets 3,200 and on; games,
+   internet culture, and climate subjects deeper.
+
 0. Daily source sweep, Jan. 2, 2027: 27 publisher RSS headline and
    byline metadata records, one for each of the 25 sectors plus local
    and international hubs, from vetted publisher feeds. Metadata only,

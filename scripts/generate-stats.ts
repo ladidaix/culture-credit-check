@@ -56,7 +56,7 @@ for (const r of CURATED) {
 }
 
 async function eachShard(fn: (labels: string[], records: CompactRecord[]) => void) {
-  for (let shard = 0; shard < 64; shard++) { // 64 shards since Dec 30, 2026
+  for (let shard = 0; shard < 128; shard++) { // 128 shards since Jan 2, 2027
     const raw = JSON.parse(await readFile(new URL(`../src/data/ingested-corpus-${shard}.json`, import.meta.url), "utf8")) as { labels: string[]; records: CompactRecord[] };
     fn(raw.labels, raw.records);
   }

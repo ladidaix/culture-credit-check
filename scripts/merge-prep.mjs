@@ -30,8 +30,8 @@ import { createInterface } from "node:readline";
  * Then: bun scripts/generate-stats.ts && node scripts/build-search-index.mjs
  */
 const TODAY = new Date().toISOString().slice(0, 10);
-const EXISTING_SHARDS = 64; // corpus on disk since the Dec 30, 2026 re-shard from 32
-const SHARDS = 64; // output shards: largest of 32 reached 92.9 MB on Dec 30, 2026, near the 90 MiB gate ceiling
+const EXISTING_SHARDS = 128; // corpus on disk since the Jan 2, 2027 re-shard from 64
+const SHARDS = 128; // output shards: largest of 64 reached 89.6 MB on Jan 2, 2027, near the 90 MiB gate ceiling
 const shardPath = (i) =>
   new URL(`../src/data/ingested-corpus-${i}.json`, import.meta.url);
 const tmpPath = (i) =>

@@ -66,7 +66,7 @@ const ids = new Set();
 const claimKeys = new Set();
 
 let sharedRefs = null;
-for (let shard = 0; shard < 64; shard += 1) { // 64 shards since Dec 30, 2026
+for (let shard = 0; shard < 128; shard += 1) { // 128 shards since Jan 2, 2027
   const raw = await readFile(new URL(`src/data/ingested-corpus-${shard}.json`, root), "utf8");
   const { labels, refs: parsedRefs, records } = JSON.parse(raw);
   if (shard === 0) sharedRefs = parsedRefs;
