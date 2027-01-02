@@ -1,12 +1,11 @@
 ## Build and hosting
 
 This is the AGPL clean-history rebuild (see `docs/AGPL-REBUILD.md`). The
-owner authorized the pointer switch Jan. 1, 2027: this history publishes
-to GitHub (`ladidaix/culture-credit-check-agpl`) and culturecreditcheck.org
-moves to it once Vercel team access is authorized and the live domain
-verifies the new build. The earlier repo (`ladidaix/culture-credit-check`)
-is never deleted or history-rewritten, and it goes private only after the
-new repository and domain verify live. See `docs/POINTER-SWITCH.md`. The build is fully open source and
+owner authorized the pointer switch Jan. 1, 2027, and it is done: this
+history publishes to GitHub as `ladidaix/culture-credit-check` (public,
+AGPL-3.0) and culturecreditcheck.org serves this build. The earlier repo
+was renamed `ladidaix/og-ccc` and made private; it is never deleted or
+history-rewritten. See `docs/POINTER-SWITCH.md`. The build is fully open source and
 reproducible locally with no proprietary wrapper; see `docs/BUILDING.md`.
 Keep `main` in a working state: tests, typecheck, guardrails gate, and a
 production build pass before every push. Never rewrite published history.

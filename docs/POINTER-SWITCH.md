@@ -24,9 +24,9 @@ the runbook, not the authorization.
 ## Switch sequence
 
 1. Owner go: create the new public GitHub repository (suggested name
-   `ladidaix/culture-credit-check-agpl`, or rename after the old repo goes
-   private if the canonical name must be reused; renaming either repo is a
-   sharing change and needs its own go).
+   `ladidaix/culture-credit-check` after the old repo is renamed
+   `og-ccc` and made private; renaming either repo is a sharing change
+   and needs its own go).
 2. Push this history (`main`) to the new repo. Confirm on GitHub: LICENSE
    renders as AGPL-3.0, README badges and counts render, CI passes.
 3. Owner go: point Vercel at the new repo (new project or relink the
@@ -45,7 +45,7 @@ the runbook, not the authorization.
    application drafts, and the link prepared for Kat Duncan. Send Kat the
    new link only after it resolves live.
 7. Only after steps 2, 5, and 6 verify live: owner go to make the old repo
-   `ladidaix/culture-credit-check` private. Do not delete it, do not
+   old repo (renamed `ladidaix/og-ccc`) private. Do not delete it, do not
    rewrite its history. Note that privatizing does not revoke MIT rights in
    copies already received.
 8. Record the switch: date, new repo URL, deployment URL, and confirmation
@@ -60,11 +60,10 @@ deleted at any step.
 
 ## Switch status, Jan. 1, 2027
 
-Owner go received Jan. 1, 2027 to execute this switch. New repository
-pointer: https://github.com/ladidaix/culture-credit-check-agpl. Site
-GitHub links, CITATION.cff, security.txt policy, self-host docs, and the
-feedback default repo now point at the new repository. The domain step
-and the old-repo private step wait until Vercel team access is authorized
-and the live domain verifies the new build on /, /scope, /check, /browse,
-/commons, /methodology, and /llms.txt. Until then the old repository
-stays public and untouched, and nothing is deleted.
+Switch completed Jan. 1, 2027. Canonical repository:
+https://github.com/ladidaix/culture-credit-check (public, AGPL-3.0).
+culturecreditcheck.org serves this build. Site GitHub links, CITATION.cff,
+security.txt policy, self-host docs, and the feedback default repo point at
+the canonical repository. The earlier repository was renamed
+`ladidaix/og-ccc` and made private after the domain verified live; nothing
+was deleted.

@@ -32,13 +32,13 @@ commit anywhere in this history.
 
 ## What this is not
 
-1. The owner authorized the pointer switch Jan. 1, 2027. This history
-   publishes as https://github.com/ladidaix/culture-credit-check-agpl, and
-   https://culturecreditcheck.org moves to it once Vercel team access is
-   authorized and the live domain verifies the new build.
-2. The earlier repository (https://github.com/ladidaix/culture-credit-check)
-   stays public and untouched until the new repository and domain verify
-   live, then goes private. It is never deleted or history-rewritten.
+1. The owner authorized the pointer switch Jan. 1, 2027, and it is done.
+   This history publishes as
+   https://github.com/ladidaix/culture-credit-check, and
+   https://culturecreditcheck.org serves this build.
+2. The earlier repository was renamed `ladidaix/og-ccc` and made private
+   after the new repository and domain verified live. It is never deleted
+   or history-rewritten.
 3. Not a relicense of upstream data or of MIT copies already out. Both keep
    their existing terms.
 
